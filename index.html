@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>DraftCoach — LoL 밴픽 코치</title>
+<style>body{font-family:sans-serif;background:#0a1428;color:#cdbf9f;margin:0;padding:24px}h1{color:#c8aa6e}.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}select{width:100%;padding:8px;margin:4px 0;background:#091428;color:#f0e6d2;border:1px solid #785a28}button{background:#c8aa6e;border:0;padding:12px 24px;font-size:16px;cursor:pointer}#out{margin-top:20px;background:#091428;padding:16px;border:1px solid #785a28;white-space:pre-line}</style></head>
+<body><h1>DraftCoach — 리그 오브 레전드 밴픽 코치</h1>
+<p>우리 팀과 상대 팀 챔피언을 고르면 조합 점수, 카운터, 운영 팁을 알려줍니다.</p>
+<div class="grid"><div><h3>우리 팀</h3><div id="ally"></div></div><div><h3>상대 팀</h3><div id="enemy"></div></div>
+<div><h3>분석</h3><button onclick="analyze()">조합 분석하기</button><div id="out">챔피언을 선택하세요.</div></div></div>
+<script>
+const champs={아리:{dmg:'AP',cc:2,mob:3,late:2},야스오:{dmg:'AD',cc:1,mob:3,late:3},말파이트:{dmg:'AP',cc:3,mob:1,late:2},징크스:{dmg:'AD',cc:1,mob:1,late:3},쓰레쉬:{dmg:'AD',cc:3,mob:1,late:1},리신:{dmg:'AD',cc:2,mob:3,late:1},오리아나:{dmg:'AP',cc:3,mob:1,late:3},케인:{dmg:'AD',cc:1,mob:3,late:2},룰루:{dmg:'AP',cc:2,mob:1,late:2},다리우스:{dmg:'AD',cc:1,mob:1,late:1}};
+const names=Object.keys(champs);
+for(const id of['ally','enemy']){const el=document.getElementById(id);for(let i=0;i<5;i++){const s=document.createElement('select');s.innerHTML='<option value="">선택</option>'+names.map(n=>`<option>${n}</option>`).join('');el.appendChild(s);}}
+function team(id){return[...document.querySelectorAll('#'+id+' select')].map(s=>s.value).filter(Boolean)}
+function score(t){if(!t.length)return null;const ap=t.filter(n=>champs[n].dmg=='AP').length,ad=t.length-ap;
+const cc=t.reduce((a,n)=>a+champs[n].cc,0),mob=t.reduce((a,n)=>a+champs[n].mob,0),late=t.reduce((a,n)=>a+champs[n].late,0);
+const bal=100-Math.abs(ap-ad)*18;return{ap,ad,cc,mob,late,total:Math.round(bal*0.4+cc*4+mob*3+late*4)}}
+function analyze(){const a=score(team('ally')),e=score(team('enemy'));if(!a||!e){out.textContent='양 팀 모두 챔피언을 선택하세요.';return}
+let tips=[];if(a.ap==0||a.ad==0)tips.push('⚠ 데미지 타입이 한쪽으로 치우쳤어요. 상대 방어 아이템에 막힐 수 있어요.');
+if(a.cc<e.cc)tips.push('상대 CC가 더 강해요. 정화/수은 장식띠를 고려하세요.');
+if(a.late>e.late)tips.push('후반이 유리해요. 초반 교전을 피하고 성장하세요.');else tips.push('초중반에 승부를 봐야 해요. 오브젝트를 빠르게 챙기세요.');
+if(a.mob>e.mob)tips.push('기동성이 좋아요. 사이드 운영과 픽오프가 유리해요.');
+out.textContent=`우리 팀 점수 ${a.total} (AP ${a.ap}/AD ${a.ad}, CC ${a.cc}, 기동 ${a.mob}, 후반 ${a.late})\n상대 팀 점수 ${e.total} (AP ${e.ap}/AD ${e.ad}, CC ${e.cc}, 기동 ${e.mob}, 후반 ${e.late})\n\n`+tips.join('\n')}
+</script></body></html>

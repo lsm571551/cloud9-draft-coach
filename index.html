@@ -7,7 +7,7 @@
 <meta name="description" content="DraftCoach is a Fearless Draft organizer and scouting workbench for League of Legends coaches: series-aware draft rules, opponent pick/ban tendencies from 1,736 pro games, and a live draft win-rate model." />
 <link rel="preconnect" href="https://ddragon.leagueoflegends.com" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a1428'/%3E%3Cpath d='M22 70 50 26l28 44z' fill='%23c8aa6e'/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="styles.css?v=4" />
+<link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
 <header class="topbar">
@@ -93,6 +93,11 @@
         <span class="clock" id="clock" aria-label="Pick timer">0:30</span>
         <span class="progress" id="draft-progress">0 / 20 actions</span>
       </div>
+    </div>
+
+    <div class="fearless-strip" id="fearless-strip-wrap">
+      <span class="fs-label" id="fearless-strip-label">Fearless pool</span>
+      <div class="fs-items" id="fearless-strip"></div>
     </div>
 
     <div class="winrate-card">
@@ -234,6 +239,6 @@
 
 <div class="toast" id="toast" hidden></div>
 
-<script type="module" src="src/main.js?v=4"></script>
+<script type="module" src="src/main.js?v=5"></script>
 </body>
 </html>

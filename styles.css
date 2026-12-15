@@ -223,6 +223,16 @@ textarea { width: 100%; resize: vertical; }
 .clock { font-variant-numeric: tabular-nums; font-size: 1rem; color: var(--gold); font-weight: 700; }
 .clock.low { color: var(--red); }
 
+.fearless-strip {
+  display: flex; align-items: center; gap: 8px;
+  background: #0c1830; border: 1px solid var(--line-soft); border-radius: 12px;
+  padding: 6px 10px; min-height: 44px; overflow: hidden;
+}
+.fs-label { font-size: 0.66rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.fs-items { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: thin; }
+.fs-items .fp-item { width: 30px; height: 30px; flex: 0 0 auto; }
+.fs-empty { font-size: 0.74rem; color: var(--muted); }
+
 .winrate-card { background: var(--panel); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 12px 14px; }
 .winrate-head { display: flex; justify-content: space-between; gap: 8px; font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; }
 .winrate-head em { color: var(--gold); font-style: normal; }

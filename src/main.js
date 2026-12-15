@@ -760,17 +760,24 @@ function renderFearless() {
   const game = viewedGame();
   const holder = $('#fearless-pool');
   holder.replaceChildren();
+  const strip = $('#fearless-strip');
+  strip.replaceChildren();
   const history = app.series.championHistory();
   const lockedHere = Array.from(game.locked);
   $('#fearless-count').textContent = app.series.fearless
     ? `${lockedHere.length} locked before Game ${app.viewIndex + 1}`
     : 'off for this series';
+  $('#fearless-strip-label').textContent = app.series.fearless
+    ? `Fearless pool · ${lockedHere.length} locked`
+    : 'Fearless off';
   if (!app.series.fearless) {
     holder.append(div('muted', 'Fearless Draft is off: every champion is available in every game.'));
+    strip.append(div('fs-empty', 'Fearless Draft is off — every champion is available in every game.'));
     return;
   }
   if (!lockedHere.length) {
     holder.append(div('muted', 'Nothing locked yet — Game 1 uses the full pool.'));
+    strip.append(div('fs-empty', 'Nothing locked yet — Game 1 uses the full pool.'));
     return;
   }
   for (const championId of lockedHere) {
@@ -783,6 +790,8 @@ function renderFearless() {
     node.title = `${champ.name} — played in game ${games.join(', ')}`;
     node.style.position = 'relative';
     holder.appendChild(node);
+    const stripNode = node.cloneNode(true);
+    strip.appendChild(stripNode);
   }
 }
 
@@ -1053,6 +1062,7 @@ function boot() {
   wire();
   renderAll();
   if (!restored) saveState();
+  else toast('Restored your last series — press “New series” to start over.');
   console.info(`DraftCoach ready · ${registry.size} champions · ${CHAMPION_STATS_META.games} scouted games · model ${MODEL.metrics ? 'hold-out AUC ' + MODEL.metrics.holdout.auc : 'baseline'}`);
 }
 

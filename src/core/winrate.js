@@ -47,6 +47,8 @@ export function logitFor(features, model) {
  *   shrunk towards 50% so the bar does not jump on the first pick.
  */
 export function predict(features, model = FALLBACK_MODEL, coverage = 1) {
+  // Nothing has been drafted: 50% is the honest answer, not the intercept.
+  if (coverage <= 0) return 0.5;
   const z = logitFor(features, model);
   const shrink = 0.12 + 0.88 * Math.max(0, Math.min(1, coverage));
   const p = sigmoid(z);
@@ -71,6 +73,13 @@ export function explain(features, model = FALLBACK_MODEL) {
 
 const LABELS = {
   strength: 'champion pool strength',
+  strengthTop: 'star power',
+  strengthFloor: 'weakest link',
+  top: 'top-lane strength',
+  jungle: 'jungle strength',
+  mid: 'mid-lane strength',
+  bot: 'bot-lane strength',
+  support: 'support strength',
   cc: 'crowd control',
   frontline: 'frontline',
   engage: 'engage',

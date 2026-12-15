@@ -36,9 +36,9 @@ const prior = {};
 const PRIOR_STRENGTH = Number(process.env.PRIOR_STRENGTH || 20);
 // CHAMPION_STATS is keyed by champion *name*; the draft data and features use
 // Data Dragon *ids* (Kai'Sa -> Kaisa), so map through the registry.
-for (const [name, stats] of Object.entries(CHAMPION_STATS)) {
-  const champ = registry.byName.get(name.toLowerCase());
-  const id = champ ? champ.id : name;
+for (const [key, stats] of Object.entries(CHAMPION_STATS)) {
+  const champ = registry.get(key) || registry.byName.get(key.toLowerCase());
+  const id = champ ? champ.id : key;
   prior[id] = { picks: stats.picks, wins: stats.wins, priorStrength: PRIOR_STRENGTH };
 }
 

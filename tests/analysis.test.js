@@ -37,9 +37,9 @@ const id = (name) => registry.byName.get(name.toLowerCase()).id;
 
 /** Champion id -> {picks, wins} prior from the GRID aggregates, keyed by id. */
 const prior = {};
-for (const [name, stats] of Object.entries(CHAMPION_STATS)) {
-  const champ = registry.byName.get(name.toLowerCase());
-  prior[champ ? champ.id : name] = { picks: stats.picks, wins: stats.wins };
+for (const [key, stats] of Object.entries(CHAMPION_STATS)) {
+  const champ = registry.get(key) || registry.byName.get(key.toLowerCase());
+  prior[champ ? champ.id : key] = { picks: stats.picks, wins: stats.wins };
 }
 
 const options = { registry, prior, model: MODEL };

@@ -28,8 +28,9 @@ const scouting = new Scouting(TENDENCY_DATA);
 
 /** Champion id -> {picks, wins} win-rate prior from the GRID aggregates. */
 const prior = {};
-for (const [name, stats] of Object.entries(CHAMPION_STATS)) {
-  const champ = registry.byName.get(name.toLowerCase());
+for (const [key, stats] of Object.entries(CHAMPION_STATS)) {
+  // Keys are Data Dragon ids; fall back to a name lookup for older data files.
+  const champ = registry.get(key) || registry.byName.get(key.toLowerCase());
   if (champ) prior[champ.id] = { picks: stats.picks, wins: stats.wins };
 }
 

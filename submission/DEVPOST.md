@@ -96,7 +96,7 @@ players.
 
 ## Accomplishments we are proud of
 
-- A Fearless engine that is tested as rules, not as a form: 33 tests over order, legality,
+- A Fearless engine that is tested as rules, not as a form: 36 tests over order, legality,
   series progression, undo/redo and snapshots.
 - Scouting that answers the brief's own question — "how does the opponent's draft change in
   a Fearless Game 3?" — with their real numbers (e.g. Orianna 5 Game-1 picks → 1 in Game 3+).
@@ -191,4 +191,4 @@ entry.
 - [ ] README lists install/run steps for a judge without Node — done (`python3 -m http.server`).
 - [ ] Text description, methodology, tooling explanation pasted — above.
 - [ ] Bonus entry link added (optional).
-- [ ] `npm test` passes on a clean clone (33 tests).
+- [ ] `npm test` passes on a clean clone (36 tests).

@@ -63,8 +63,8 @@ npm test
 ```
 
 ```
-# tests 33
-# pass 33
+# tests 36
+# pass 36
 # fail 0
 ```
 
@@ -76,6 +76,8 @@ The suite covers the parts that must not be wrong:
 - **Analysis** (`tests/analysis.test.js`): composition aggregation, role assignment,
   feature symmetry, model explanations adding up to the logit, partial-draft shrinkage,
   scouting sample sizes and confidence, recommendation ordering, share-code round trip.
+- **The demo script** (`tests/demo.test.js`): the scripted Bo3 replayed through the real
+  engine — every champion resolves, every Fearless pick is legal, the series ends 2-1.
 
 ## How the scouting data was built
 

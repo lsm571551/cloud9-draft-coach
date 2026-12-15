@@ -6,6 +6,8 @@ Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 — **Category 2 (LoL): Macro
 
 > Live app: **https://lsm571551.github.io/cloud9-draft-coach/** (no install, no account)
 > Demo video: see `demo/DEMO_SCRIPT.md` (3-minute script and shot list)
+> `demo/legacy-prototype-demo.mp4` is the earlier 3-field prototype from 2026-12-13, kept for
+> history; the current app is the one described here.
 
 DraftCoach replaces the pre-match spreadsheet. It runs a real best-of-3 / best-of-5
 draft with **Fearless Draft rules enforced by an engine, not by memory** — champions
@@ -40,7 +42,7 @@ Three things make it different from a draft simulator:
 | Understand why the bar moved | win-rate card → *advantages / deficits* |
 | Judge how much to trust the model | **Model** tab (hold-out metrics + calibration) |
 | Save a series, share it with another coach, export JSON | Share / Load / Export |
-| Record a demo without improvising | **▶ Demo** (scripted Fearless Bo3) |
+| Record a demo without improvising | **▶ Demo** (scripted Fearless Bo3: 64% → 56% → 51%, C9 win 2-1) |
 
 ## Run it
 

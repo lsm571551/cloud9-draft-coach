@@ -1,101 +1,110 @@
 # Demo video — 3-minute script
 
 **Target length: 2:50.** Public on YouTube. Record at 1440×900 or larger, browser at 100%
-zoom, dark room, no notifications. The app has a **▶ Demo** button that plays a scripted
+zoom, dark room, notifications off. The app has a **▶ Demo** button that plays a scripted
 Fearless Bo3 by itself (520 ms per action), so the draft footage needs no improvisation —
-record one clean take with the demo running and talk over it.
+record one clean take with the demo running and talk over it. The demo's own captions
+appear in a bar above the board, so the video can follow without the narration.
 
 Live app: **https://lsm571551.github.io/cloud9-draft-coach/**
 
+## What the demo series is designed to show
+
+| Game | What happens | What the screen proves |
+| --- | --- | --- |
+| 1 | C9 draft their own pool; the bar reads **64% blue** | the model agrees with the draft a coach would call good |
+| 2 | Fearless removed ten champions; TL get theirs; the bar flips to **56% red** | the same board, opposite read — and the rule that caused it |
+| 3 | 20 champions locked; the bar reads **51% blue** | a genuinely even draft — the model does not invent certainty |
+
+C9 win 2–1. The demo drafts are hand-written from each team's most-picked champions (not
+GRID match data), so the board agrees with the scouting card; `tests/demo.test.js` replays
+the whole series through the real rules engine on every test run.
+
 ## Before recording
 
-1. Open the live URL in a fresh tab (local storage is empty → a clean Game 1).
-2. Set the window to about 1440×900 so the board, scouting tab and win-rate bar are all
-   visible without scrolling.
-3. Disable notifications; close other tabs.
-4. Have this script on a second screen or phone.
+1. Open the live URL in a fresh tab (empty local storage → a clean Game 1).
+2. Window about 1440×900 so the board, the win-rate card and the pool are visible at once.
+3. Close other tabs; disable notifications.
+4. Put this script on a second screen or your phone.
 
 ## Shot list and narration
 
-### 0:00–0:20 — The problem (screen: the draft board, empty)
+### 0:00–0:20 — The problem (screen: the empty board)
 
 > "Every League coach prepares a series the same way: a spreadsheet, a notes app and
 > memory. And the part a spreadsheet cannot do is the part that decides a series —
-> **Fearless Draft**. Every champion you played in Game 1 is gone in Game 3. In a Game 5,
-> forty champions are off the board. DraftCoach* is a draft organizer that enforces that
-> rule, and puts the opponent's real tendencies next to it."
+> **Fearless Draft**. Every champion played in Game 1 is gone by Game 3. In a Game 5, forty
+> champions are off the board. DraftCoach runs that rule, and puts the opponent's real
+> tendencies next to it."
 
-*On screen: point at the 20-slot board, then at the "Fearless" switch.*
+*On screen: point at the 20-slot board, then the "Fearless" switch.*
 
 ### 0:20–1:05 — Scouting before the first ban (screen: **Scouting** tab)
 
-> "This is Team Liquid Alienware, Cloud9's opponent. 57 games from the LCS in this data
-> set. Their signature picks: Lee Sin at nearly five times the league rate, Seraphine, Jarvan
-> IV. They ban Varus 21 times — that is their read on the meta. And here is the Fearless
-> part: Orianna, Sion and Ryze each show up five times in their Game 1s, and once in Game
-> 3 and later. Their Game 1 comfort plan is exactly what Fearless takes away. That is a
-> ban-list decision a coach can act on, with the sample size next to it."
+> "This is Team Liquid Alienware — 57 games from the LCS in the data set. Their signature
+> picks: Lee Sin at nearly five times the league rate, Seraphine, Jarvan IV. They ban Varus
+> 21 times. And the Fearless question: Orianna, Sion and Ryze each show up five times in
+> their Game 1s and once in Game 3 and later. Their Game 1 comfort plan is exactly what
+> Fearless takes away — that is a ban-list decision with a sample size next to it."
 
-*On screen: scroll the five scouting cards slowly: signature picks → ban priorities →
-what they leave open → Fearless shift → side preference. Hover the "medium" confidence
-tag.*
+*On screen: scroll the five scouting cards: signature picks → ban priorities → what they
+leave open → Fearless shift → side preference. Hover the confidence tag.*
 
 ### 1:05–1:55 — Draft the series (screen: **Champions** tab, press **▶ Demo**)
 
-> "Now the draft. This is the real pro order — three bans each, blue first pick, red with
-> the last pick of the game, verified against 1,736 pro drafts. The demo plays C9's Game 1
-> plan: first-pick Corki, take Alistar, Gnar and Skarner for the front line. Watch the
-> win-rate bar: it starts at fifty with no picks — deliberately — and only moves as the
-> comps take shape."
+> "Now the draft, in the real pro order — three bans each, blue first pick, red last,
+> verified against 1,736 pro drafts. C9 draft their own pool: Renekton, Wukong, Taliyah,
+> then Ezreal and Alistar. Watch the bar: it starts at fifty with no picks, deliberately,
+> and lands at sixty-four for C9 by the last pick."
 
-*On screen: let it run through Game 1. Point at a filled slot, then at the win-rate bar
-and the three "advantages / deficits" lines under it.*
+*On screen: let Game 1 run. Point at a filled slot, then at the bar and the three
+advantages/deficits lines beneath it.*
 
-> "Every point on that bar is explained by the same features a coach names out loud:
-> champion strength, lane strength, early power, range. The model is a small logistic
-> regression fitted on real drafts — and it is honest: hold-out AUC 0.57. Draft-only
-> prediction is weak signal, and the Model tab says so with the numbers."
+> "Every point on that bar is the same vocabulary a coach uses: champion strength, lane
+> strength, early power, range. It is a small logistic regression fitted on real drafts, and
+> it is honest — hold-out AUC 0.57. Draft-only prediction is weak signal, and the Model tab
+> says so with the numbers."
 
 ### 1:55–2:35 — Fearless across games (screen: Game 2 → Game 3)
 
-> "Game 1 goes to C9. Start Game 2 — and the pool has changed: ten champions are locked
-> out, shown here in the Fearless pool. The board greys them out, and if a coach tries to
-> pick one, the engine refuses with the reason. In Game 2, six ADCs go before the first
-> pick. By Game 3, twenty champions are gone, and both teams are drafting from the deep
-> pool — which is the moment the scouting card matters most."
+> "Game 1 goes to C9. Start Game 2 — ten champions are now locked, shown in the Fearless
+> pool, and the board greys them out. Try to pick one and the engine refuses with the
+> reason. TL get their own pool this time: Xayah, Seraphine, Ashe, Orianna, Rumble. The bar
+> flips to fifty-six for TL — and TL win the game. By Game 3, twenty champions are gone and
+> the model calls it fifty-one-fifty, which is what an even draft should look like."
 
-*On screen: click **Start Game 2**, then show the greyed-out grid and the Fearless pool;
-during Game 3, open **Coach** and show a recommendation with its reasons.*
+*On screen: click **Start Game 2**; show the greyed-out grid and the Fearless pool; in Game
+3 click a locked champion once to show the refusal toast; open **Coach** during the last ban
+to show one recommendation with its reasons.*
 
 ### 2:35–2:50 — Close
 
-> "Series saved, shareable as a code, exportable as JSON. It runs in the browser with no
-> install, no account and no backend — built in WebStorm with JetBrains Air and Junie,
-> with the data pipeline and this draft engine tested end to end. Draft smarter."
+> "Notes, save, a share code, JSON export. It runs in the browser with no install, no account
+> and no backend — built in WebStorm with JetBrains Air and Junie, and the rules engine is
+> tested to the last legal pick. Draft smarter."
 
 ## Screen-recording checklist
 
-- [ ] Start on the empty board, team names visible (Cloud9 Kia vs Team Liquid Alienware).
-- [ ] Scouting tab: keep the opponent dropdown on Team Liquid Alienware.
-- [ ] Demo runs to completion (≈32 seconds) without touching the mouse — if a step is
-      missed, **■ Stop** and press **▶ Demo** again for a clean take.
-- [ ] Show one deliberate illegal action: click a Fearless-locked champion and let the
-      toast appear (0:10 of Game 2 is a good moment).
-- [ ] Show the Model tab for ~8 seconds with the hold-out AUC and the calibration table.
-- [ ] End on the series score 2–1.
+- [ ] Starts on the empty board with the demo's team names in place.
+- [ ] Scouting tab: opponent stays **Team Liquid Alienware**.
+- [ ] One deliberate illegal pick, to show the Fearless refusal (a Game 3 lock is a good one).
+- [ ] Model tab on screen ~8 seconds: hold-out AUC, accuracy, log loss, calibration table.
+- [ ] Series ends 2–1 with the C9 score highlighted.
+- [ ] If a demo step is missed: **■ Stop**, then **▶ Demo** again for a clean take.
 
 ## Narration numbers (all from the app / repo)
 
-| Claim | Where it comes from |
+| Claim | Source |
 | --- | --- |
-| 1,736 pro drafts, 745 series | `data/champion-stats.json` meta |
+| 1,736 pro drafts from 745 series | `data/champion-stats.json` meta |
 | hold-out AUC 0.568, log loss 0.6887 | `data/model.json` → Model tab |
-| TL 57 games, Lee Sin 6/57 ≈ 4.8× | Scouting tab |
-| Orianna/Sion/Ryze 5 → 1 across Game 1 → Game 3+ | Scouting → Fearless shift |
+| TL 57 games; Lee Sin 6/57 ≈ 4.8× | Scouting tab |
+| Orianna/Sion/Ryze 5 → 1 (Game 1 → Game 3+) | Scouting → Fearless shift |
+| 64% → 56% → 51% across the three games | the win-rate card during the demo |
 | 20 champions locked by Game 3, 40 by Game 5 | the Fearless engine |
 
 ## Optional 30-second cut (for X / LinkedIn)
 
-"Fearless Draft is the hardest thing to run on a spreadsheet: Game 5 can lose 40 champions.
-DraftCoach enforces it, and shows the opponent's Game 1 comfort picks that Fearless will
-take away — from 1,736 real pro drafts. Live demo: lsm571551.github.io/cloud9-draft-coach"
+"Fearless Draft is the hardest thing to run on a spreadsheet: a Game 5 can lose 40 champions.
+DraftCoach enforces it, and shows the opponent's Game 1 comfort picks that Fearless will take
+away — from 1,736 real pro drafts. Live demo: lsm571551.github.io/cloud9-draft-coach"

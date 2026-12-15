@@ -333,6 +333,8 @@ function slotElement({ side, kind, index, slotNumber, championId }) {
       const info = div('slot-info');
       info.append(div('slot-role', role ? role.label : 'Pick'), div('slot-name', '—'));
       node.append(info);
+    } else {
+      node.append(div('slot-index', `B${index ?? ''}`));
     }
     node.title = `${slotLabel(slotNumber)} — empty`;
     node.addEventListener('click', () => {
@@ -349,9 +351,9 @@ function renderBoard() {
     const banHolder = $(`#bans-${side}`);
     banHolder.replaceChildren();
     const banSlots = DRAFT_SEQUENCE.filter((s) => s.side === side && s.kind === 'ban');
-    banSlots.forEach((slot) => {
+    banSlots.forEach((slot, banIndex) => {
       const championId = game.slotAt(slot.slot)?.champion || null;
-      banHolder.appendChild(slotElement({ side, kind: 'ban', slotNumber: slot.slot, championId }));
+      banHolder.appendChild(slotElement({ side, kind: 'ban', index: banIndex + 1, slotNumber: slot.slot, championId }));
     });
 
     const pickHolder = $(`#picks-${side}`);

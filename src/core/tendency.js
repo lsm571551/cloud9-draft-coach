@@ -29,9 +29,12 @@ export function smoothedRate(count, n, prior, k = SMOOTHING) {
 export class Scouting {
   /**
    * @param {{baseline: {picks: Record<string,number>, wins: Record<string,number>, games: number}, teams: Record<string, object>}} dataset
+   * @param {{nameOf?: (championId: string) => string}} [options] display-name resolver,
+   *   used in the sentence-form summaries (the UI passes the champion registry).
    */
-  constructor(dataset) {
+  constructor(dataset, { nameOf = (id) => id } = {}) {
     this.dataset = dataset;
+    this.nameOf = nameOf;
     this.baseline = dataset.baseline;
     this.teams = dataset.teams;
   }
@@ -171,7 +174,7 @@ export class Scouting {
       rises,
       summary: drops.length
         ? `${teamName} leans on ${drops.length} comfort pick${drops.length > 1 ? 's' : ''} in Game 1 that mostly disappear in Game 3+ (${drops
-            .map((d) => `${d.championId}: ${d.g1}→${d.g3}`)
+            .map((d) => `${this.nameOf(d.championId)}: ${d.g1}→${d.g3}`)
             .join(', ')}).`
         : `${teamName}'s Game 1 and Game 3+ pools look similar in this sample.`,
     };

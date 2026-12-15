@@ -24,7 +24,7 @@ const STORAGE_KEY = 'draftcoach.series.v1';
 const ACTION_SECONDS = 30;
 
 const registry = new Registry(CHAMPIONS);
-const scouting = new Scouting(TENDENCY_DATA);
+const scouting = new Scouting(TENDENCY_DATA, { nameOf: (id) => registry.name(id) });
 
 /** Champion id -> {picks, wins} win-rate prior from the GRID aggregates. */
 const prior = {};

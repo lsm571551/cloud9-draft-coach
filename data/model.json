@@ -1,0 +1,148 @@
+{
+ "version": 1,
+ "trainedAt": "2026-12-15",
+ "source": "GRID official LoL esports data (LCK, LEC, LCS, LTA 2025-2026); features from src/core/composition.js",
+ "features": [
+  "strength",
+  "strengthTop",
+  "strengthFloor",
+  "top",
+  "jungle",
+  "mid",
+  "bot",
+  "support",
+  "cc",
+  "frontline",
+  "engage",
+  "peel",
+  "mobility",
+  "early",
+  "late",
+  "melee",
+  "range",
+  "purity"
+ ],
+ "intercept": 0.073809,
+ "weights": {
+  "strength": 0.179497,
+  "strengthTop": -0.056808,
+  "strengthFloor": -0.002469,
+  "top": 0.122081,
+  "jungle": 0.042026,
+  "mid": 0.104451,
+  "bot": 0.075066,
+  "support": 0.082169,
+  "cc": 0.0,
+  "frontline": 0.0,
+  "engage": 0.025108,
+  "peel": 0.0,
+  "mobility": 0.026074,
+  "early": 0.048612,
+  "late": 0.013089,
+  "melee": -0.000232,
+  "range": 0.048102,
+  "purity": -0.014941
+ },
+ "means": {
+  "strength": -0.016825,
+  "strengthTop": -0.019078,
+  "strengthFloor": -0.013701,
+  "top": -0.022561,
+  "jungle": -0.019719,
+  "mid": -0.015883,
+  "bot": -0.003749,
+  "support": -0.022212,
+  "cc": 0.000422,
+  "frontline": -0.001152,
+  "engage": -0.003533,
+  "peel": 0.004224,
+  "mobility": -0.007642,
+  "early": -0.001882,
+  "late": 0.004839,
+  "melee": 0.001843,
+  "range": -0.003733,
+  "purity": 0.002419
+ },
+ "stds": {
+  "strength": 0.108639,
+  "strengthTop": 0.124551,
+  "strengthFloor": 0.142774,
+  "top": 0.224257,
+  "jungle": 0.189918,
+  "mid": 0.237081,
+  "bot": 0.252356,
+  "support": 0.224364,
+  "cc": 0.150566,
+  "frontline": 0.167887,
+  "engage": 0.164744,
+  "peel": 0.14412,
+  "mobility": 0.209528,
+  "early": 0.130555,
+  "late": 0.130685,
+  "melee": 0.173727,
+  "range": 0.225442,
+  "purity": 0.207284
+ },
+ "metrics": {
+  "holdout": {
+   "games": 452,
+   "accuracy": 0.5354,
+   "auc": 0.5676,
+   "logLoss": 0.6887,
+   "brier": 0.2477,
+   "blueWinRate": 0.5111,
+   "baseLogLoss": 0.6929
+  },
+  "train": {
+   "games": 1284,
+   "accuracy": 0.6044,
+   "auc": 0.6159,
+   "logLoss": 0.6736,
+   "brier": 0.2402,
+   "blueWinRate": 0.5202,
+   "baseLogLoss": 0.6923
+  },
+  "all": {
+   "games": 1736,
+   "accuracy": 0.5841,
+   "auc": 0.6044,
+   "logLoss": 0.6764,
+   "brier": 0.2417,
+   "blueWinRate": 0.5179,
+   "baseLogLoss": 0.6925
+  },
+  "crossValidation": {
+   "folds": 5,
+   "auc": 0.5837,
+   "accuracy": 0.5588,
+   "logLoss": 0.6848,
+   "brier": 0.2457
+  },
+  "split": {
+   "trainSeason": "2025",
+   "testSeason": "2026",
+   "l2": 5.0,
+   "priorStrength": 20
+  },
+  "calibration": [
+   {
+    "range": "0.2-0.4",
+    "predicted": 0.367,
+    "actual": 0.361,
+    "games": 36
+   },
+   {
+    "range": "0.4-0.6",
+    "predicted": 0.508,
+    "actual": 0.502,
+    "games": 309
+   },
+   {
+    "range": "0.6-0.8",
+    "predicted": 0.651,
+    "actual": 0.589,
+    "games": 107
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "draftcoach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DraftCoach — Fearless Draft organizer and scouting workbench for League of Legends coaches (Cloud9 x JetBrains: Sky's The Limit Hackathon 2026).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "python3 -m http.server 8080",
+    "build:data": "python3 scripts/build_data.py",
+    "features": "node scripts/export_training_features.mjs",
+    "train": "python3 scripts/train_model.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

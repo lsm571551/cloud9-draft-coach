@@ -1,0 +1,13 @@
+# Local training data (not redistributable under the GRID licence)
+local/
+
+# Tooling
+node_modules/
+*.log
+.DS_Store
+__pycache__/
+.venv/
+
+# Generated screenshots/recordings from the demo script
+demo/*.mp4
+demo/*.webm

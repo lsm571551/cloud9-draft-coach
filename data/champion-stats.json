@@ -1,0 +1,3940 @@
+{
+ "meta": {
+  "source": "GRID official LoL esports data (Sky's The Limit 2026 starter), LCK/LEC/LCS/LTA 2025-2026",
+  "games": 1718,
+  "series": 743,
+  "championCount": 156,
+  "sideWins": {
+   "blue": 887,
+   "red": 831
+  },
+  "note": "Derived aggregates only. Raw GRID event data is not redistributed."
+ },
+ "champions": {
+  "Skarner": {
+   "picks": 217,
+   "bans": 316,
+   "wins": 97,
+   "winRate": 0.447,
+   "winRateSmoothed": 0.4659,
+   "presence": 0.1551,
+   "pickRate": 0.0632,
+   "banRate": 0.092,
+   "firstPickRate": 0.1244,
+   "avgPickOrder": 11.52,
+   "game1Share": 0.41,
+   "bySeason": {
+    "2025": 175,
+    "2026": 42
+   },
+   "winsBySeason": {
+    "2025": 76,
+    "2026": 21
+   },
+   "gamesBySeason": {
+    "2025": 175,
+    "2026": 42
+   }
+  },
+  "Viktor": {
+   "picks": 262,
+   "bans": 149,
+   "wins": 119,
+   "winRate": 0.4542,
+   "winRateSmoothed": 0.4686,
+   "presence": 0.1196,
+   "pickRate": 0.0763,
+   "banRate": 0.0434,
+   "firstPickRate": 0.1336,
+   "avgPickOrder": 12.69,
+   "game1Share": 0.248,
+   "bySeason": {
+    "2025": 204,
+    "2026": 58
+   },
+   "winsBySeason": {
+    "2025": 92,
+    "2026": 27
+   },
+   "gamesBySeason": {
+    "2025": 204,
+    "2026": 58
+   }
+  },
+  "Corki": {
+   "picks": 411,
+   "bans": 126,
+   "wins": 176,
+   "winRate": 0.4282,
+   "winRateSmoothed": 0.4444,
+   "presence": 0.1563,
+   "pickRate": 0.1196,
+   "banRate": 0.0367,
+   "firstPickRate": 0.056,
+   "avgPickOrder": 12.61,
+   "game1Share": 0.545,
+   "bySeason": {
+    "2025": 309,
+    "2026": 102
+   },
+   "winsBySeason": {
+    "2025": 132,
+    "2026": 44
+   },
+   "gamesBySeason": {
+    "2025": 309,
+    "2026": 102
+   }
+  },
+  "K'Sante": {
+   "picks": 305,
+   "bans": 156,
+   "wins": 135,
+   "winRate": 0.4426,
+   "winRateSmoothed": 0.4588,
+   "presence": 0.1342,
+   "pickRate": 0.0888,
+   "banRate": 0.0454,
+   "firstPickRate": 0.1082,
+   "avgPickOrder": 13.62,
+   "game1Share": 0.452,
+   "bySeason": {
+    "2025": 199,
+    "2026": 106
+   },
+   "winsBySeason": {
+    "2025": 88,
+    "2026": 47
+   },
+   "gamesBySeason": {
+    "2025": 199,
+    "2026": 106
+   }
+  },
+  "Yone": {
+   "picks": 219,
+   "bans": 533,
+   "wins": 123,
+   "winRate": 0.5616,
+   "winRateSmoothed": 0.5398,
+   "presence": 0.2189,
+   "pickRate": 0.0637,
+   "banRate": 0.1551,
+   "firstPickRate": 0.1598,
+   "avgPickOrder": 11.62,
+   "game1Share": 0.479,
+   "bySeason": {
+    "2025": 186,
+    "2026": 33
+   },
+   "winsBySeason": {
+    "2025": 107,
+    "2026": 16
+   },
+   "gamesBySeason": {
+    "2025": 186,
+    "2026": 33
+   }
+  },
+  "Sejuani": {
+   "picks": 284,
+   "bans": 178,
+   "wins": 137,
+   "winRate": 0.4824,
+   "winRateSmoothed": 0.4876,
+   "presence": 0.1345,
+   "pickRate": 0.0827,
+   "banRate": 0.0518,
+   "firstPickRate": 0.0634,
+   "avgPickOrder": 11.12,
+   "game1Share": 0.437,
+   "bySeason": {
+    "2025": 260,
+    "2026": 24
+   },
+   "winsBySeason": {
+    "2025": 123,
+    "2026": 14
+   },
+   "gamesBySeason": {
+    "2025": 260,
+    "2026": 24
+   }
+  },
+  "Leona": {
+   "picks": 229,
+   "bans": 86,
+   "wins": 101,
+   "winRate": 0.441,
+   "winRateSmoothed": 0.4613,
+   "presence": 0.0917,
+   "pickRate": 0.0666,
+   "banRate": 0.025,
+   "firstPickRate": 0.0175,
+   "avgPickOrder": 16.24,
+   "game1Share": 0.41,
+   "bySeason": {
+    "2025": 216,
+    "2026": 13
+   },
+   "winsBySeason": {
+    "2025": 93,
+    "2026": 8
+   },
+   "gamesBySeason": {
+    "2025": 216,
+    "2026": 13
+   }
+  },
+  "Miss Fortune": {
+   "picks": 201,
+   "bans": 137,
+   "wins": 96,
+   "winRate": 0.4776,
+   "winRateSmoothed": 0.486,
+   "presence": 0.0984,
+   "pickRate": 0.0585,
+   "banRate": 0.0399,
+   "firstPickRate": 0.0448,
+   "avgPickOrder": 13.06,
+   "game1Share": 0.393,
+   "bySeason": {
+    "2025": 184,
+    "2026": 17
+   },
+   "winsBySeason": {
+    "2025": 93,
+    "2026": 3
+   },
+   "gamesBySeason": {
+    "2025": 184,
+    "2026": 17
+   }
+  },
+  "Rell": {
+   "picks": 381,
+   "bans": 113,
+   "wins": 188,
+   "winRate": 0.4934,
+   "winRateSmoothed": 0.495,
+   "presence": 0.1438,
+   "pickRate": 0.1109,
+   "banRate": 0.0329,
+   "firstPickRate": 0.0026,
+   "avgPickOrder": 17.07,
+   "game1Share": 0.53,
+   "bySeason": {
+    "2025": 345,
+    "2026": 36
+   },
+   "winsBySeason": {
+    "2025": 175,
+    "2026": 13
+   },
+   "gamesBySeason": {
+    "2025": 345,
+    "2026": 36
+   }
+  },
+  "Jayce": {
+   "picks": 275,
+   "bans": 434,
+   "wins": 125,
+   "winRate": 0.4545,
+   "winRateSmoothed": 0.4684,
+   "presence": 0.2063,
+   "pickRate": 0.08,
+   "banRate": 0.1263,
+   "firstPickRate": 0.2327,
+   "avgPickOrder": 11.24,
+   "game1Share": 0.527,
+   "bySeason": {
+    "2025": 216,
+    "2026": 59
+   },
+   "winsBySeason": {
+    "2025": 99,
+    "2026": 26
+   },
+   "gamesBySeason": {
+    "2025": 216,
+    "2026": 59
+   }
+  },
+  "Ashe": {
+   "picks": 191,
+   "bans": 162,
+   "wins": 106,
+   "winRate": 0.555,
+   "winRateSmoothed": 0.5338,
+   "presence": 0.1027,
+   "pickRate": 0.0556,
+   "banRate": 0.0471,
+   "firstPickRate": 0.1099,
+   "avgPickOrder": 11.56,
+   "game1Share": 0.429,
+   "bySeason": {
+    "2025": 116,
+    "2026": 75
+   },
+   "winsBySeason": {
+    "2025": 60,
+    "2026": 46
+   },
+   "gamesBySeason": {
+    "2025": 116,
+    "2026": 75
+   }
+  },
+  "Kalista": {
+   "picks": 124,
+   "bans": 571,
+   "wins": 69,
+   "winRate": 0.5565,
+   "winRateSmoothed": 0.5287,
+   "presence": 0.2023,
+   "pickRate": 0.0361,
+   "banRate": 0.1662,
+   "firstPickRate": 0.2581,
+   "avgPickOrder": 10.9,
+   "game1Share": 0.444,
+   "bySeason": {
+    "2025": 109,
+    "2026": 15
+   },
+   "winsBySeason": {
+    "2025": 60,
+    "2026": 9
+   },
+   "gamesBySeason": {
+    "2025": 109,
+    "2026": 15
+   }
+  },
+  "Varus": {
+   "picks": 351,
+   "bans": 821,
+   "wins": 187,
+   "winRate": 0.5328,
+   "winRateSmoothed": 0.5244,
+   "presence": 0.3411,
+   "pickRate": 0.1022,
+   "banRate": 0.2389,
+   "firstPickRate": 0.3818,
+   "avgPickOrder": 9.59,
+   "game1Share": 0.564,
+   "bySeason": {
+    "2025": 281,
+    "2026": 70
+   },
+   "winsBySeason": {
+    "2025": 146,
+    "2026": 41
+   },
+   "gamesBySeason": {
+    "2025": 281,
+    "2026": 70
+   }
+  },
+  "Rumble": {
+   "picks": 473,
+   "bans": 496,
+   "wins": 254,
+   "winRate": 0.537,
+   "winRateSmoothed": 0.5295,
+   "presence": 0.282,
+   "pickRate": 0.1377,
+   "banRate": 0.1444,
+   "firstPickRate": 0.2833,
+   "avgPickOrder": 9.76,
+   "game1Share": 0.638,
+   "bySeason": {
+    "2025": 340,
+    "2026": 133
+   },
+   "winsBySeason": {
+    "2025": 182,
+    "2026": 72
+   },
+   "gamesBySeason": {
+    "2025": 340,
+    "2026": 133
+   }
+  },
+  "Aurora": {
+   "picks": 283,
+   "bans": 276,
+   "wins": 142,
+   "winRate": 0.5018,
+   "winRateSmoothed": 0.5012,
+   "presence": 0.1627,
+   "pickRate": 0.0824,
+   "banRate": 0.0803,
+   "firstPickRate": 0.0636,
+   "avgPickOrder": 12.64,
+   "game1Share": 0.459,
+   "bySeason": {
+    "2025": 214,
+    "2026": 69
+   },
+   "winsBySeason": {
+    "2025": 107,
+    "2026": 35
+   },
+   "gamesBySeason": {
+    "2025": 214,
+    "2026": 69
+   }
+  },
+  "Azir": {
+   "picks": 401,
+   "bans": 625,
+   "wins": 191,
+   "winRate": 0.4763,
+   "winRateSmoothed": 0.4818,
+   "presence": 0.2986,
+   "pickRate": 0.1167,
+   "banRate": 0.1819,
+   "firstPickRate": 0.3741,
+   "avgPickOrder": 9.52,
+   "game1Share": 0.633,
+   "bySeason": {
+    "2025": 290,
+    "2026": 111
+   },
+   "winsBySeason": {
+    "2025": 139,
+    "2026": 52
+   },
+   "gamesBySeason": {
+    "2025": 290,
+    "2026": 111
+   }
+  },
+  "Ziggs": {
+   "picks": 86,
+   "bans": 114,
+   "wins": 47,
+   "winRate": 0.5465,
+   "winRateSmoothed": 0.5194,
+   "presence": 0.0582,
+   "pickRate": 0.025,
+   "banRate": 0.0332,
+   "firstPickRate": 0.0465,
+   "avgPickOrder": 13.73,
+   "game1Share": 0.244,
+   "bySeason": {
+    "2025": 73,
+    "2026": 13
+   },
+   "winsBySeason": {
+    "2025": 40,
+    "2026": 7
+   },
+   "gamesBySeason": {
+    "2025": 73,
+    "2026": 13
+   }
+  },
+  "Ambessa": {
+   "picks": 376,
+   "bans": 306,
+   "wins": 182,
+   "winRate": 0.484,
+   "winRateSmoothed": 0.4879,
+   "presence": 0.1985,
+   "pickRate": 0.1094,
+   "banRate": 0.0891,
+   "firstPickRate": 0.1011,
+   "avgPickOrder": 12.55,
+   "game1Share": 0.516,
+   "bySeason": {
+    "2025": 299,
+    "2026": 77
+   },
+   "winsBySeason": {
+    "2025": 142,
+    "2026": 40
+   },
+   "gamesBySeason": {
+    "2025": 299,
+    "2026": 77
+   }
+  },
+  "Kai'Sa": {
+   "picks": 287,
+   "bans": 218,
+   "wins": 155,
+   "winRate": 0.5401,
+   "winRateSmoothed": 0.5283,
+   "presence": 0.147,
+   "pickRate": 0.0835,
+   "banRate": 0.0634,
+   "firstPickRate": 0.0035,
+   "avgPickOrder": 14.9,
+   "game1Share": 0.449,
+   "bySeason": {
+    "2025": 243,
+    "2026": 44
+   },
+   "winsBySeason": {
+    "2025": 131,
+    "2026": 24
+   },
+   "gamesBySeason": {
+    "2025": 243,
+    "2026": 44
+   }
+  },
+  "Jax": {
+   "picks": 159,
+   "bans": 165,
+   "wins": 87,
+   "winRate": 0.5472,
+   "winRateSmoothed": 0.5269,
+   "presence": 0.0943,
+   "pickRate": 0.0463,
+   "banRate": 0.048,
+   "firstPickRate": 0.0252,
+   "avgPickOrder": 14.47,
+   "game1Share": 0.239,
+   "bySeason": {
+    "2025": 142,
+    "2026": 17
+   },
+   "winsBySeason": {
+    "2025": 81,
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 142,
+    "2026": 17
+   }
+  },
+  "Viego": {
+   "picks": 56,
+   "bans": 18,
+   "wins": 23,
+   "winRate": 0.4107,
+   "winRateSmoothed": 0.4716,
+   "presence": 0.0215,
+   "pickRate": 0.0163,
+   "banRate": 0.0052,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 15.23,
+   "game1Share": 0.125,
+   "bySeason": {
+    "2025": 55,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 22,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 55,
+    "2026": 1
+   }
+  },
+  "Wukong": {
+   "picks": 338,
+   "bans": 190,
+   "wins": 178,
+   "winRate": 0.5266,
+   "winRateSmoothed": 0.5197,
+   "presence": 0.1537,
+   "pickRate": 0.0984,
+   "banRate": 0.0553,
+   "firstPickRate": 0.142,
+   "avgPickOrder": 11.05,
+   "game1Share": 0.494,
+   "bySeason": {
+    "2025": 253,
+    "2026": 85
+   },
+   "winsBySeason": {
+    "2025": 136,
+    "2026": 42
+   },
+   "gamesBySeason": {
+    "2025": 253,
+    "2026": 85
+   }
+  },
+  "Taliyah": {
+   "picks": 378,
+   "bans": 388,
+   "wins": 214,
+   "winRate": 0.5661,
+   "winRateSmoothed": 0.5502,
+   "presence": 0.2229,
+   "pickRate": 0.11,
+   "banRate": 0.1129,
+   "firstPickRate": 0.1614,
+   "avgPickOrder": 10.6,
+   "game1Share": 0.553,
+   "bySeason": {
+    "2025": 305,
+    "2026": 73
+   },
+   "winsBySeason": {
+    "2025": 174,
+    "2026": 40
+   },
+   "gamesBySeason": {
+    "2025": 305,
+    "2026": 73
+   }
+  },
+  "Rakan": {
+   "picks": 384,
+   "bans": 276,
+   "wins": 209,
+   "winRate": 0.5443,
+   "winRateSmoothed": 0.5337,
+   "presence": 0.1921,
+   "pickRate": 0.1118,
+   "banRate": 0.0803,
+   "firstPickRate": 0.0026,
+   "avgPickOrder": 16.59,
+   "game1Share": 0.464,
+   "bySeason": {
+    "2025": 310,
+    "2026": 74
+   },
+   "winsBySeason": {
+    "2025": 164,
+    "2026": 45
+   },
+   "gamesBySeason": {
+    "2025": 310,
+    "2026": 74
+   }
+  },
+  "Galio": {
+   "picks": 205,
+   "bans": 112,
+   "wins": 96,
+   "winRate": 0.4683,
+   "winRateSmoothed": 0.48,
+   "presence": 0.0923,
+   "pickRate": 0.0597,
+   "banRate": 0.0326,
+   "firstPickRate": 0.0146,
+   "avgPickOrder": 13.3,
+   "game1Share": 0.38,
+   "bySeason": {
+    "2025": 171,
+    "2026": 34
+   },
+   "winsBySeason": {
+    "2025": 79,
+    "2026": 17
+   },
+   "gamesBySeason": {
+    "2025": 171,
+    "2026": 34
+   }
+  },
+  "Poppy": {
+   "picks": 220,
+   "bans": 531,
+   "wins": 126,
+   "winRate": 0.5727,
+   "winRateSmoothed": 0.5471,
+   "presence": 0.2186,
+   "pickRate": 0.064,
+   "banRate": 0.1545,
+   "firstPickRate": 0.0045,
+   "avgPickOrder": 14.6,
+   "game1Share": 0.418,
+   "bySeason": {
+    "2025": 198,
+    "2026": 22
+   },
+   "winsBySeason": {
+    "2025": 114,
+    "2026": 12
+   },
+   "gamesBySeason": {
+    "2025": 198,
+    "2026": 22
+   }
+  },
+  "Xayah": {
+   "picks": 182,
+   "bans": 153,
+   "wins": 104,
+   "winRate": 0.5714,
+   "winRateSmoothed": 0.543,
+   "presence": 0.0975,
+   "pickRate": 0.053,
+   "banRate": 0.0445,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 15.32,
+   "game1Share": 0.352,
+   "bySeason": {
+    "2025": 148,
+    "2026": 34
+   },
+   "winsBySeason": {
+    "2025": 84,
+    "2026": 20
+   },
+   "gamesBySeason": {
+    "2025": 148,
+    "2026": 34
+   }
+  },
+  "Nocturne": {
+   "picks": 149,
+   "bans": 309,
+   "wins": 66,
+   "winRate": 0.443,
+   "winRateSmoothed": 0.4684,
+   "presence": 0.1333,
+   "pickRate": 0.0434,
+   "banRate": 0.0899,
+   "firstPickRate": 0.0537,
+   "avgPickOrder": 11.86,
+   "game1Share": 0.356,
+   "bySeason": {
+    "2025": 89,
+    "2026": 60
+   },
+   "winsBySeason": {
+    "2025": 43,
+    "2026": 23
+   },
+   "gamesBySeason": {
+    "2025": 89,
+    "2026": 60
+   }
+  },
+  "Vi": {
+   "picks": 351,
+   "bans": 698,
+   "wins": 170,
+   "winRate": 0.4843,
+   "winRateSmoothed": 0.4883,
+   "presence": 0.3053,
+   "pickRate": 0.1022,
+   "banRate": 0.2031,
+   "firstPickRate": 0.3305,
+   "avgPickOrder": 9.3,
+   "game1Share": 0.527,
+   "bySeason": {
+    "2025": 248,
+    "2026": 103
+   },
+   "winsBySeason": {
+    "2025": 122,
+    "2026": 48
+   },
+   "gamesBySeason": {
+    "2025": 248,
+    "2026": 103
+   }
+  },
+  "Ornn": {
+   "picks": 101,
+   "bans": 70,
+   "wins": 54,
+   "winRate": 0.5347,
+   "winRateSmoothed": 0.5158,
+   "presence": 0.0498,
+   "pickRate": 0.0294,
+   "banRate": 0.0204,
+   "firstPickRate": 0.0099,
+   "avgPickOrder": 14.73,
+   "game1Share": 0.465,
+   "bySeason": {
+    "2025": 67,
+    "2026": 34
+   },
+   "winsBySeason": {
+    "2025": 35,
+    "2026": 19
+   },
+   "gamesBySeason": {
+    "2025": 67,
+    "2026": 34
+   }
+  },
+  "Nautilus": {
+   "picks": 313,
+   "bans": 391,
+   "wins": 138,
+   "winRate": 0.4409,
+   "winRateSmoothed": 0.4573,
+   "presence": 0.2049,
+   "pickRate": 0.0911,
+   "banRate": 0.1138,
+   "firstPickRate": 0.0032,
+   "avgPickOrder": 16.08,
+   "game1Share": 0.441,
+   "bySeason": {
+    "2025": 237,
+    "2026": 76
+   },
+   "winsBySeason": {
+    "2025": 106,
+    "2026": 32
+   },
+   "gamesBySeason": {
+    "2025": 237,
+    "2026": 76
+   }
+  },
+  "Caitlyn": {
+   "picks": 117,
+   "bans": 118,
+   "wins": 66,
+   "winRate": 0.5641,
+   "winRateSmoothed": 0.5316,
+   "presence": 0.0684,
+   "pickRate": 0.0341,
+   "banRate": 0.0343,
+   "firstPickRate": 0.0513,
+   "avgPickOrder": 12.32,
+   "game1Share": 0.35,
+   "bySeason": {
+    "2025": 47,
+    "2026": 70
+   },
+   "winsBySeason": {
+    "2025": 26,
+    "2026": 40
+   },
+   "gamesBySeason": {
+    "2025": 47,
+    "2026": 70
+   }
+  },
+  "Xin Zhao": {
+   "picks": 492,
+   "bans": 185,
+   "wins": 250,
+   "winRate": 0.5081,
+   "winRateSmoothed": 0.5065,
+   "presence": 0.197,
+   "pickRate": 0.1432,
+   "banRate": 0.0538,
+   "firstPickRate": 0.0976,
+   "avgPickOrder": 10.54,
+   "game1Share": 0.522,
+   "bySeason": {
+    "2025": 376,
+    "2026": 116
+   },
+   "winsBySeason": {
+    "2025": 194,
+    "2026": 56
+   },
+   "gamesBySeason": {
+    "2025": 376,
+    "2026": 116
+   }
+  },
+  "Renata Glasc": {
+   "picks": 122,
+   "bans": 94,
+   "wins": 61,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0629,
+   "pickRate": 0.0355,
+   "banRate": 0.0274,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 15.32,
+   "game1Share": 0.336,
+   "bySeason": {
+    "2025": 104,
+    "2026": 18
+   },
+   "winsBySeason": {
+    "2025": 51,
+    "2026": 10
+   },
+   "gamesBySeason": {
+    "2025": 104,
+    "2026": 18
+   }
+  },
+  "Renekton": {
+   "picks": 233,
+   "bans": 191,
+   "wins": 129,
+   "winRate": 0.5536,
+   "winRateSmoothed": 0.5354,
+   "presence": 0.1234,
+   "pickRate": 0.0678,
+   "banRate": 0.0556,
+   "firstPickRate": 0.0558,
+   "avgPickOrder": 13.92,
+   "game1Share": 0.262,
+   "bySeason": {
+    "2025": 155,
+    "2026": 78
+   },
+   "winsBySeason": {
+    "2025": 94,
+    "2026": 35
+   },
+   "gamesBySeason": {
+    "2025": 155,
+    "2026": 78
+   }
+  },
+  "Gragas": {
+   "picks": 63,
+   "bans": 19,
+   "wins": 31,
+   "winRate": 0.4921,
+   "winRateSmoothed": 0.4973,
+   "presence": 0.0239,
+   "pickRate": 0.0183,
+   "banRate": 0.0055,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.98,
+   "game1Share": 0.349,
+   "bySeason": {
+    "2025": 55,
+    "2026": 8
+   },
+   "winsBySeason": {
+    "2025": 27,
+    "2026": 4
+   },
+   "gamesBySeason": {
+    "2025": 55,
+    "2026": 8
+   }
+  },
+  "Brand": {
+   "picks": 9,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.2222,
+   "winRateSmoothed": 0.4806,
+   "presence": 0.0029,
+   "pickRate": 0.0026,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.89,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 7,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 7,
+    "2026": 2
+   }
+  },
+  "Yasuo": {
+   "picks": 19,
+   "bans": 15,
+   "wins": 8,
+   "winRate": 0.4211,
+   "winRateSmoothed": 0.4892,
+   "presence": 0.0099,
+   "pickRate": 0.0055,
+   "banRate": 0.0044,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 14.89,
+   "game1Share": 0.211,
+   "bySeason": {
+    "2025": 11,
+    "2026": 8
+   },
+   "winsBySeason": {
+    "2025": 3,
+    "2026": 5
+   },
+   "gamesBySeason": {
+    "2025": 11,
+    "2026": 8
+   }
+  },
+  "Lee Sin": {
+   "picks": 70,
+   "bans": 70,
+   "wins": 36,
+   "winRate": 0.5143,
+   "winRateSmoothed": 0.5053,
+   "presence": 0.0407,
+   "pickRate": 0.0204,
+   "banRate": 0.0204,
+   "firstPickRate": 0.0571,
+   "avgPickOrder": 14.99,
+   "game1Share": 0.171,
+   "bySeason": {
+    "2025": 42,
+    "2026": 28
+   },
+   "winsBySeason": {
+    "2025": 22,
+    "2026": 14
+   },
+   "gamesBySeason": {
+    "2025": 42,
+    "2026": 28
+   }
+  },
+  "LeBlanc": {
+   "picks": 30,
+   "bans": 51,
+   "wins": 14,
+   "winRate": 0.4667,
+   "winRateSmoothed": 0.4933,
+   "presence": 0.0236,
+   "pickRate": 0.0087,
+   "banRate": 0.0148,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.97,
+   "game1Share": 0.3,
+   "bySeason": {
+    "2025": 13,
+    "2026": 17
+   },
+   "winsBySeason": {
+    "2025": 5,
+    "2026": 9
+   },
+   "gamesBySeason": {
+    "2025": 13,
+    "2026": 17
+   }
+  },
+  "Nidalee": {
+   "picks": 78,
+   "bans": 82,
+   "wins": 45,
+   "winRate": 0.5769,
+   "winRateSmoothed": 0.5303,
+   "presence": 0.0466,
+   "pickRate": 0.0227,
+   "banRate": 0.0239,
+   "firstPickRate": 0.1538,
+   "avgPickOrder": 11.99,
+   "game1Share": 0.372,
+   "bySeason": {
+    "2025": 73,
+    "2026": 5
+   },
+   "winsBySeason": {
+    "2025": 44,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 73,
+    "2026": 5
+   }
+  },
+  "Orianna": {
+   "picks": 249,
+   "bans": 367,
+   "wins": 130,
+   "winRate": 0.5221,
+   "winRateSmoothed": 0.5149,
+   "presence": 0.1793,
+   "pickRate": 0.0725,
+   "banRate": 0.1068,
+   "firstPickRate": 0.245,
+   "avgPickOrder": 10.29,
+   "game1Share": 0.57,
+   "bySeason": {
+    "2025": 168,
+    "2026": 81
+   },
+   "winsBySeason": {
+    "2025": 86,
+    "2026": 44
+   },
+   "gamesBySeason": {
+    "2025": 168,
+    "2026": 81
+   }
+  },
+  "Zyra": {
+   "picks": 58,
+   "bans": 113,
+   "wins": 28,
+   "winRate": 0.4828,
+   "winRateSmoothed": 0.4944,
+   "presence": 0.0498,
+   "pickRate": 0.0169,
+   "banRate": 0.0329,
+   "firstPickRate": 0.1379,
+   "avgPickOrder": 10.83,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2025": 58
+   },
+   "winsBySeason": {
+    "2025": 28
+   },
+   "gamesBySeason": {
+    "2025": 58
+   }
+  },
+  "Akali": {
+   "picks": 115,
+   "bans": 187,
+   "wins": 50,
+   "winRate": 0.4348,
+   "winRateSmoothed": 0.4681,
+   "presence": 0.0879,
+   "pickRate": 0.0335,
+   "banRate": 0.0544,
+   "firstPickRate": 0.0087,
+   "avgPickOrder": 14.57,
+   "game1Share": 0.357,
+   "bySeason": {
+    "2025": 71,
+    "2026": 44
+   },
+   "winsBySeason": {
+    "2025": 28,
+    "2026": 22
+   },
+   "gamesBySeason": {
+    "2025": 71,
+    "2026": 44
+   }
+  },
+  "Alistar": {
+   "picks": 392,
+   "bans": 306,
+   "wins": 212,
+   "winRate": 0.5408,
+   "winRateSmoothed": 0.5312,
+   "presence": 0.2031,
+   "pickRate": 0.1141,
+   "banRate": 0.0891,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.51,
+   "game1Share": 0.513,
+   "bySeason": {
+    "2025": 329,
+    "2026": 63
+   },
+   "winsBySeason": {
+    "2025": 178,
+    "2026": 34
+   },
+   "gamesBySeason": {
+    "2025": 329,
+    "2026": 63
+   }
+  },
+  "Maokai": {
+   "picks": 162,
+   "bans": 205,
+   "wins": 91,
+   "winRate": 0.5617,
+   "winRateSmoothed": 0.5355,
+   "presence": 0.1068,
+   "pickRate": 0.0471,
+   "banRate": 0.0597,
+   "firstPickRate": 0.1358,
+   "avgPickOrder": 11.31,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 156,
+    "2026": 6
+   },
+   "winsBySeason": {
+    "2025": 89,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 156,
+    "2026": 6
+   }
+  },
+  "Ezreal": {
+   "picks": 415,
+   "bans": 272,
+   "wins": 207,
+   "winRate": 0.4988,
+   "winRateSmoothed": 0.4991,
+   "presence": 0.1999,
+   "pickRate": 0.1208,
+   "banRate": 0.0792,
+   "firstPickRate": 0.0458,
+   "avgPickOrder": 12.45,
+   "game1Share": 0.576,
+   "bySeason": {
+    "2025": 299,
+    "2026": 116
+   },
+   "winsBySeason": {
+    "2025": 149,
+    "2026": 58
+   },
+   "gamesBySeason": {
+    "2025": 299,
+    "2026": 116
+   }
+  },
+  "Braum": {
+   "picks": 222,
+   "bans": 205,
+   "wins": 106,
+   "winRate": 0.4775,
+   "winRateSmoothed": 0.4854,
+   "presence": 0.1243,
+   "pickRate": 0.0646,
+   "banRate": 0.0597,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.12,
+   "game1Share": 0.378,
+   "bySeason": {
+    "2025": 209,
+    "2026": 13
+   },
+   "winsBySeason": {
+    "2025": 100,
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 209,
+    "2026": 13
+   }
+  },
+  "Sion": {
+   "picks": 297,
+   "bans": 178,
+   "wins": 142,
+   "winRate": 0.4781,
+   "winRateSmoothed": 0.4844,
+   "presence": 0.1382,
+   "pickRate": 0.0864,
+   "banRate": 0.0518,
+   "firstPickRate": 0.0673,
+   "avgPickOrder": 13.68,
+   "game1Share": 0.384,
+   "bySeason": {
+    "2025": 203,
+    "2026": 94
+   },
+   "winsBySeason": {
+    "2025": 97,
+    "2026": 45
+   },
+   "gamesBySeason": {
+    "2025": 203,
+    "2026": 94
+   }
+  },
+  "Ivern": {
+   "picks": 34,
+   "bans": 59,
+   "wins": 19,
+   "winRate": 0.5588,
+   "winRateSmoothed": 0.513,
+   "presence": 0.0271,
+   "pickRate": 0.0099,
+   "banRate": 0.0172,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 13.35,
+   "game1Share": 0.412,
+   "bySeason": {
+    "2025": 33,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 18,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 33,
+    "2026": 1
+   }
+  },
+  "Smolder": {
+   "picks": 46,
+   "bans": 26,
+   "wins": 17,
+   "winRate": 0.3696,
+   "winRateSmoothed": 0.4639,
+   "presence": 0.021,
+   "pickRate": 0.0134,
+   "banRate": 0.0076,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.78,
+   "game1Share": 0.304,
+   "bySeason": {
+    "2025": 39,
+    "2026": 7
+   },
+   "winsBySeason": {
+    "2025": 15,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 39,
+    "2026": 7
+   }
+  },
+  "Blitzcrank": {
+   "picks": 34,
+   "bans": 25,
+   "wins": 19,
+   "winRate": 0.5588,
+   "winRateSmoothed": 0.513,
+   "presence": 0.0172,
+   "pickRate": 0.0099,
+   "banRate": 0.0073,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.29,
+   "game1Share": 0.088,
+   "bySeason": {
+    "2025": 32,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 18,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 32,
+    "2026": 2
+   }
+  },
+  "Kindred": {
+   "picks": 6,
+   "bans": 6,
+   "wins": 2,
+   "winRate": 0.3333,
+   "winRateSmoothed": 0.4921,
+   "presence": 0.0035,
+   "pickRate": 0.0017,
+   "banRate": 0.0017,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 14.83,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 6
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 6
+   }
+  },
+  "Zeri": {
+   "picks": 100,
+   "bans": 29,
+   "wins": 43,
+   "winRate": 0.43,
+   "winRateSmoothed": 0.4682,
+   "presence": 0.0375,
+   "pickRate": 0.0291,
+   "banRate": 0.0084,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.54,
+   "game1Share": 0.18,
+   "bySeason": {
+    "2025": 90,
+    "2026": 10
+   },
+   "winsBySeason": {
+    "2025": 40,
+    "2026": 3
+   },
+   "gamesBySeason": {
+    "2025": 90,
+    "2026": 10
+   }
+  },
+  "Jinx": {
+   "picks": 57,
+   "bans": 25,
+   "wins": 26,
+   "winRate": 0.4561,
+   "winRateSmoothed": 0.4859,
+   "presence": 0.0239,
+   "pickRate": 0.0166,
+   "banRate": 0.0073,
+   "firstPickRate": 0.0175,
+   "avgPickOrder": 15.02,
+   "game1Share": 0.105,
+   "bySeason": {
+    "2025": 51,
+    "2026": 6
+   },
+   "winsBySeason": {
+    "2025": 23,
+    "2026": 3
+   },
+   "gamesBySeason": {
+    "2025": 51,
+    "2026": 6
+   }
+  },
+  "Lulu": {
+   "picks": 138,
+   "bans": 106,
+   "wins": 67,
+   "winRate": 0.4855,
+   "winRateSmoothed": 0.4922,
+   "presence": 0.071,
+   "pickRate": 0.0402,
+   "banRate": 0.0308,
+   "firstPickRate": 0.1159,
+   "avgPickOrder": 13.2,
+   "game1Share": 0.246,
+   "bySeason": {
+    "2025": 50,
+    "2026": 88
+   },
+   "winsBySeason": {
+    "2025": 23,
+    "2026": 44
+   },
+   "gamesBySeason": {
+    "2025": 50,
+    "2026": 88
+   }
+  },
+  "Jarvan IV": {
+   "picks": 205,
+   "bans": 247,
+   "wins": 103,
+   "winRate": 0.5024,
+   "winRateSmoothed": 0.5015,
+   "presence": 0.1315,
+   "pickRate": 0.0597,
+   "banRate": 0.0719,
+   "firstPickRate": 0.1366,
+   "avgPickOrder": 10.44,
+   "game1Share": 0.424,
+   "bySeason": {
+    "2025": 108,
+    "2026": 97
+   },
+   "winsBySeason": {
+    "2025": 59,
+    "2026": 44
+   },
+   "gamesBySeason": {
+    "2025": 108,
+    "2026": 97
+   }
+  },
+  "Lucian": {
+   "picks": 201,
+   "bans": 201,
+   "wins": 92,
+   "winRate": 0.4577,
+   "winRateSmoothed": 0.4735,
+   "presence": 0.117,
+   "pickRate": 0.0585,
+   "banRate": 0.0585,
+   "firstPickRate": 0.0448,
+   "avgPickOrder": 13.14,
+   "game1Share": 0.308,
+   "bySeason": {
+    "2025": 144,
+    "2026": 57
+   },
+   "winsBySeason": {
+    "2025": 65,
+    "2026": 27
+   },
+   "gamesBySeason": {
+    "2025": 144,
+    "2026": 57
+   }
+  },
+  "Sylas": {
+   "picks": 145,
+   "bans": 130,
+   "wins": 74,
+   "winRate": 0.5103,
+   "winRateSmoothed": 0.5057,
+   "presence": 0.08,
+   "pickRate": 0.0422,
+   "banRate": 0.0378,
+   "firstPickRate": 0.0138,
+   "avgPickOrder": 15.12,
+   "game1Share": 0.228,
+   "bySeason": {
+    "2025": 119,
+    "2026": 26
+   },
+   "winsBySeason": {
+    "2025": 60,
+    "2026": 14
+   },
+   "gamesBySeason": {
+    "2025": 119,
+    "2026": 26
+   }
+  },
+  "Xerath": {
+   "picks": 7,
+   "bans": 1,
+   "wins": 3,
+   "winRate": 0.4286,
+   "winRateSmoothed": 0.4961,
+   "presence": 0.0023,
+   "pickRate": 0.002,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.29,
+   "game1Share": 0.286,
+   "bySeason": {
+    "2025": 6,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 2,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 6,
+    "2026": 1
+   }
+  },
+  "Elise": {
+   "picks": 54,
+   "bans": 76,
+   "wins": 26,
+   "winRate": 0.4815,
+   "winRateSmoothed": 0.4943,
+   "presence": 0.0378,
+   "pickRate": 0.0157,
+   "banRate": 0.0221,
+   "firstPickRate": 0.037,
+   "avgPickOrder": 15.96,
+   "game1Share": 0.444,
+   "bySeason": {
+    "2025": 51,
+    "2026": 3
+   },
+   "winsBySeason": {
+    "2025": 24,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 51,
+    "2026": 3
+   }
+  },
+  "Ahri": {
+   "picks": 273,
+   "bans": 94,
+   "wins": 123,
+   "winRate": 0.4505,
+   "winRateSmoothed": 0.4656,
+   "presence": 0.1068,
+   "pickRate": 0.0795,
+   "banRate": 0.0274,
+   "firstPickRate": 0.0073,
+   "avgPickOrder": 13.26,
+   "game1Share": 0.392,
+   "bySeason": {
+    "2025": 221,
+    "2026": 52
+   },
+   "winsBySeason": {
+    "2025": 98,
+    "2026": 25
+   },
+   "gamesBySeason": {
+    "2025": 221,
+    "2026": 52
+   }
+  },
+  "Jhin": {
+   "picks": 267,
+   "bans": 104,
+   "wins": 119,
+   "winRate": 0.4457,
+   "winRateSmoothed": 0.4625,
+   "presence": 0.108,
+   "pickRate": 0.0777,
+   "banRate": 0.0303,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 15.05,
+   "game1Share": 0.457,
+   "bySeason": {
+    "2025": 203,
+    "2026": 64
+   },
+   "winsBySeason": {
+    "2025": 93,
+    "2026": 26
+   },
+   "gamesBySeason": {
+    "2025": 203,
+    "2026": 64
+   }
+  },
+  "Bard": {
+   "picks": 205,
+   "bans": 215,
+   "wins": 98,
+   "winRate": 0.478,
+   "winRateSmoothed": 0.4862,
+   "presence": 0.1222,
+   "pickRate": 0.0597,
+   "banRate": 0.0626,
+   "firstPickRate": 0.039,
+   "avgPickOrder": 15.15,
+   "game1Share": 0.424,
+   "bySeason": {
+    "2025": 99,
+    "2026": 106
+   },
+   "winsBySeason": {
+    "2025": 45,
+    "2026": 53
+   },
+   "gamesBySeason": {
+    "2025": 99,
+    "2026": 106
+   }
+  },
+  "Gnar": {
+   "picks": 206,
+   "bans": 151,
+   "wins": 108,
+   "winRate": 0.5243,
+   "winRateSmoothed": 0.5153,
+   "presence": 0.1039,
+   "pickRate": 0.06,
+   "banRate": 0.0439,
+   "firstPickRate": 0.0194,
+   "avgPickOrder": 15.89,
+   "game1Share": 0.325,
+   "bySeason": {
+    "2025": 124,
+    "2026": 82
+   },
+   "winsBySeason": {
+    "2025": 61,
+    "2026": 47
+   },
+   "gamesBySeason": {
+    "2025": 124,
+    "2026": 82
+   }
+  },
+  "Hwei": {
+   "picks": 59,
+   "bans": 27,
+   "wins": 27,
+   "winRate": 0.4576,
+   "winRateSmoothed": 0.486,
+   "presence": 0.025,
+   "pickRate": 0.0172,
+   "banRate": 0.0079,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.2,
+   "game1Share": 0.254,
+   "bySeason": {
+    "2025": 47,
+    "2026": 12
+   },
+   "winsBySeason": {
+    "2025": 21,
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 47,
+    "2026": 12
+   }
+  },
+  "Tristana": {
+   "picks": 56,
+   "bans": 30,
+   "wins": 29,
+   "winRate": 0.5179,
+   "winRateSmoothed": 0.5057,
+   "presence": 0.025,
+   "pickRate": 0.0163,
+   "banRate": 0.0087,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.16,
+   "game1Share": 0.214,
+   "bySeason": {
+    "2025": 54,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 28,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 54,
+    "2026": 2
+   }
+  },
+  "Neeko": {
+   "picks": 269,
+   "bans": 356,
+   "wins": 144,
+   "winRate": 0.5353,
+   "winRateSmoothed": 0.5244,
+   "presence": 0.1819,
+   "pickRate": 0.0783,
+   "banRate": 0.1036,
+   "firstPickRate": 0.0743,
+   "avgPickOrder": 13.79,
+   "game1Share": 0.435,
+   "bySeason": {
+    "2025": 194,
+    "2026": 75
+   },
+   "winsBySeason": {
+    "2025": 105,
+    "2026": 39
+   },
+   "gamesBySeason": {
+    "2025": 194,
+    "2026": 75
+   }
+  },
+  "Draven": {
+   "picks": 17,
+   "bans": 51,
+   "wins": 9,
+   "winRate": 0.5294,
+   "winRateSmoothed": 0.5036,
+   "presence": 0.0198,
+   "pickRate": 0.0049,
+   "banRate": 0.0148,
+   "firstPickRate": 0.0588,
+   "avgPickOrder": 12.53,
+   "game1Share": 0.471,
+   "bySeason": {
+    "2025": 17
+   },
+   "winsBySeason": {
+    "2025": 9
+   },
+   "gamesBySeason": {
+    "2025": 17
+   }
+  },
+  "Gangplank": {
+   "picks": 12,
+   "bans": 5,
+   "wins": 6,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0049,
+   "pickRate": 0.0035,
+   "banRate": 0.0015,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 19.17,
+   "game1Share": 0.083,
+   "bySeason": {
+    "2025": 12
+   },
+   "winsBySeason": {
+    "2025": 6
+   },
+   "gamesBySeason": {
+    "2025": 12
+   }
+  },
+  "Lillia": {
+   "picks": 63,
+   "bans": 54,
+   "wins": 34,
+   "winRate": 0.5397,
+   "winRateSmoothed": 0.5137,
+   "presence": 0.0341,
+   "pickRate": 0.0183,
+   "banRate": 0.0157,
+   "firstPickRate": 0.0317,
+   "avgPickOrder": 11.84,
+   "game1Share": 0.254,
+   "bySeason": {
+    "2025": 63
+   },
+   "winsBySeason": {
+    "2025": 34
+   },
+   "gamesBySeason": {
+    "2025": 63
+   }
+  },
+  "Sett": {
+   "picks": 8,
+   "bans": 10,
+   "wins": 7,
+   "winRate": 0.875,
+   "winRateSmoothed": 0.5234,
+   "presence": 0.0052,
+   "pickRate": 0.0023,
+   "banRate": 0.0029,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.38,
+   "game1Share": 0.375,
+   "bySeason": {
+    "2025": 8
+   },
+   "winsBySeason": {
+    "2025": 7
+   },
+   "gamesBySeason": {
+    "2025": 8
+   }
+  },
+  "Pantheon": {
+   "picks": 299,
+   "bans": 538,
+   "wins": 147,
+   "winRate": 0.4916,
+   "winRateSmoothed": 0.494,
+   "presence": 0.2436,
+   "pickRate": 0.087,
+   "banRate": 0.1566,
+   "firstPickRate": 0.1839,
+   "avgPickOrder": 10.39,
+   "game1Share": 0.515,
+   "bySeason": {
+    "2025": 201,
+    "2026": 98
+   },
+   "winsBySeason": {
+    "2025": 98,
+    "2026": 49
+   },
+   "gamesBySeason": {
+    "2025": 201,
+    "2026": 98
+   }
+  },
+  "Zilean": {
+   "picks": 3,
+   "bans": 1,
+   "wins": 1,
+   "winRate": 0.3333,
+   "winRateSmoothed": 0.4959,
+   "presence": 0.0012,
+   "pickRate": 0.0009,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.67,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 3
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 3
+   }
+  },
+  "Garen": {
+   "picks": 8,
+   "bans": 7,
+   "wins": 3,
+   "winRate": 0.375,
+   "winRateSmoothed": 0.4922,
+   "presence": 0.0044,
+   "pickRate": 0.0023,
+   "banRate": 0.002,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.5,
+   "game1Share": 0.25,
+   "bySeason": {
+    "2025": 7,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 2,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 7,
+    "2026": 1
+   }
+  },
+  "Tahm Kench": {
+   "picks": 14,
+   "bans": 8,
+   "wins": 5,
+   "winRate": 0.3571,
+   "winRateSmoothed": 0.4851,
+   "presence": 0.0064,
+   "pickRate": 0.0041,
+   "banRate": 0.0023,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 19.14,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 13,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 5
+   },
+   "gamesBySeason": {
+    "2025": 13,
+    "2026": 1
+   }
+  },
+  "Pyke": {
+   "picks": 19,
+   "bans": 12,
+   "wins": 11,
+   "winRate": 0.5789,
+   "winRateSmoothed": 0.5108,
+   "presence": 0.009,
+   "pickRate": 0.0055,
+   "banRate": 0.0035,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.84,
+   "game1Share": 0.211,
+   "bySeason": {
+    "2025": 16,
+    "2026": 3
+   },
+   "winsBySeason": {
+    "2025": 11
+   },
+   "gamesBySeason": {
+    "2025": 16,
+    "2026": 3
+   }
+  },
+  "Seraphine": {
+   "picks": 93,
+   "bans": 63,
+   "wins": 52,
+   "winRate": 0.5591,
+   "winRateSmoothed": 0.5258,
+   "presence": 0.0454,
+   "pickRate": 0.0271,
+   "banRate": 0.0183,
+   "firstPickRate": 0.1398,
+   "avgPickOrder": 11.26,
+   "game1Share": 0.495,
+   "bySeason": {
+    "2025": 13,
+    "2026": 80
+   },
+   "winsBySeason": {
+    "2025": 6,
+    "2026": 46
+   },
+   "gamesBySeason": {
+    "2025": 13,
+    "2026": 80
+   }
+  },
+  "Cassiopeia": {
+   "picks": 78,
+   "bans": 131,
+   "wins": 38,
+   "winRate": 0.4872,
+   "winRateSmoothed": 0.4949,
+   "presence": 0.0608,
+   "pickRate": 0.0227,
+   "banRate": 0.0381,
+   "firstPickRate": 0.0897,
+   "avgPickOrder": 13.63,
+   "game1Share": 0.423,
+   "bySeason": {
+    "2025": 38,
+    "2026": 40
+   },
+   "winsBySeason": {
+    "2025": 21,
+    "2026": 17
+   },
+   "gamesBySeason": {
+    "2025": 38,
+    "2026": 40
+   }
+  },
+  "Olaf": {
+   "picks": 31,
+   "bans": 57,
+   "wins": 16,
+   "winRate": 0.5161,
+   "winRateSmoothed": 0.5033,
+   "presence": 0.0256,
+   "pickRate": 0.009,
+   "banRate": 0.0166,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.35,
+   "game1Share": 0.355,
+   "bySeason": {
+    "2025": 15,
+    "2026": 16
+   },
+   "winsBySeason": {
+    "2025": 8,
+    "2026": 8
+   },
+   "gamesBySeason": {
+    "2025": 15,
+    "2026": 16
+   }
+  },
+  "Zoe": {
+   "picks": 14,
+   "bans": 5,
+   "wins": 8,
+   "winRate": 0.5714,
+   "winRateSmoothed": 0.5075,
+   "presence": 0.0055,
+   "pickRate": 0.0041,
+   "banRate": 0.0015,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.93,
+   "game1Share": 0.214,
+   "bySeason": {
+    "2025": 11,
+    "2026": 3
+   },
+   "winsBySeason": {
+    "2025": 6,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 11,
+    "2026": 3
+   }
+  },
+  "Urgot": {
+   "picks": 7,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.2857,
+   "winRateSmoothed": 0.4882,
+   "presence": 0.0023,
+   "pickRate": 0.002,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.29,
+   "game1Share": 0.143,
+   "bySeason": {
+    "2025": 7
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 7
+   }
+  },
+  "Nami": {
+   "picks": 125,
+   "bans": 36,
+   "wins": 63,
+   "winRate": 0.504,
+   "winRateSmoothed": 0.502,
+   "presence": 0.0469,
+   "pickRate": 0.0364,
+   "banRate": 0.0105,
+   "firstPickRate": 0.048,
+   "avgPickOrder": 13.14,
+   "game1Share": 0.408,
+   "bySeason": {
+    "2025": 32,
+    "2026": 93
+   },
+   "winsBySeason": {
+    "2025": 15,
+    "2026": 48
+   },
+   "gamesBySeason": {
+    "2025": 32,
+    "2026": 93
+   }
+  },
+  "Lux": {
+   "picks": 4,
+   "bans": 3,
+   "wins": 3,
+   "winRate": 0.75,
+   "winRateSmoothed": 0.5081,
+   "presence": 0.002,
+   "pickRate": 0.0012,
+   "banRate": 0.0009,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.25,
+   "game1Share": 0.25,
+   "bySeason": {
+    "2025": 2,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 1,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 2,
+    "2026": 2
+   }
+  },
+  "Yuumi": {
+   "picks": 6,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 0.3333,
+   "winRateSmoothed": 0.4921,
+   "presence": 0.0017,
+   "pickRate": 0.0017,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.5,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 3,
+    "2026": 3
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 3,
+    "2026": 3
+   }
+  },
+  "Karma": {
+   "picks": 133,
+   "bans": 204,
+   "wins": 61,
+   "winRate": 0.4586,
+   "winRateSmoothed": 0.4783,
+   "presence": 0.0981,
+   "pickRate": 0.0387,
+   "banRate": 0.0594,
+   "firstPickRate": 0.1729,
+   "avgPickOrder": 13.83,
+   "game1Share": 0.489,
+   "bySeason": {
+    "2025": 60,
+    "2026": 73
+   },
+   "winsBySeason": {
+    "2025": 29,
+    "2026": 32
+   },
+   "gamesBySeason": {
+    "2025": 60,
+    "2026": 73
+   }
+  },
+  "Swain": {
+   "picks": 10,
+   "bans": 2,
+   "wins": 6,
+   "winRate": 0.6,
+   "winRateSmoothed": 0.5077,
+   "presence": 0.0035,
+   "pickRate": 0.0029,
+   "banRate": 0.0006,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.6,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2025": 8,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 5,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 8,
+    "2026": 2
+   }
+  },
+  "Kog'Maw": {
+   "picks": 6,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 0.3333,
+   "winRateSmoothed": 0.4921,
+   "presence": 0.0017,
+   "pickRate": 0.0017,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 4,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 4,
+    "2026": 2
+   }
+  },
+  "Udyr": {
+   "picks": 3,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 0.3333,
+   "winRateSmoothed": 0.4959,
+   "presence": 0.0009,
+   "pickRate": 0.0009,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 15,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 3
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 3
+   }
+  },
+  "Gwen": {
+   "picks": 231,
+   "bans": 479,
+   "wins": 113,
+   "winRate": 0.4892,
+   "winRateSmoothed": 0.4929,
+   "presence": 0.2066,
+   "pickRate": 0.0672,
+   "banRate": 0.1394,
+   "firstPickRate": 0.329,
+   "avgPickOrder": 10.39,
+   "game1Share": 0.636,
+   "bySeason": {
+    "2025": 211,
+    "2026": 20
+   },
+   "winsBySeason": {
+    "2025": 107,
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 211,
+    "2026": 20
+   }
+  },
+  "Camille": {
+   "picks": 64,
+   "bans": 40,
+   "wins": 38,
+   "winRate": 0.5938,
+   "winRateSmoothed": 0.5326,
+   "presence": 0.0303,
+   "pickRate": 0.0186,
+   "banRate": 0.0116,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.58,
+   "game1Share": 0.203,
+   "bySeason": {
+    "2025": 53,
+    "2026": 11
+   },
+   "winsBySeason": {
+    "2025": 33,
+    "2026": 5
+   },
+   "gamesBySeason": {
+    "2025": 53,
+    "2026": 11
+   }
+  },
+  "Riven": {
+   "picks": 3,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.6667,
+   "winRateSmoothed": 0.5041,
+   "presence": 0.0012,
+   "pickRate": 0.0009,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16,
+   "game1Share": 0.667,
+   "bySeason": {
+    "2025": 3
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 3
+   }
+  },
+  "Senna": {
+   "picks": 92,
+   "bans": 76,
+   "wins": 50,
+   "winRate": 0.5435,
+   "winRateSmoothed": 0.5189,
+   "presence": 0.0489,
+   "pickRate": 0.0268,
+   "banRate": 0.0221,
+   "firstPickRate": 0.0761,
+   "avgPickOrder": 13.6,
+   "game1Share": 0.272,
+   "bySeason": {
+    "2025": 79,
+    "2026": 13
+   },
+   "winsBySeason": {
+    "2025": 41,
+    "2026": 9
+   },
+   "gamesBySeason": {
+    "2025": 79,
+    "2026": 13
+   }
+  },
+  "Nilah": {
+   "picks": 2,
+   "bans": 1,
+   "wins": 1,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0009,
+   "pickRate": 0.0006,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 19,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2025": 2
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 2
+   }
+  },
+  "Twisted Fate": {
+   "picks": 40,
+   "bans": 26,
+   "wins": 19,
+   "winRate": 0.475,
+   "winRateSmoothed": 0.4938,
+   "presence": 0.0192,
+   "pickRate": 0.0116,
+   "banRate": 0.0076,
+   "firstPickRate": 0.075,
+   "avgPickOrder": 15.2,
+   "game1Share": 0.25,
+   "bySeason": {
+    "2025": 19,
+    "2026": 21
+   },
+   "winsBySeason": {
+    "2025": 8,
+    "2026": 11
+   },
+   "gamesBySeason": {
+    "2025": 19,
+    "2026": 21
+   }
+  },
+  "Syndra": {
+   "picks": 42,
+   "bans": 29,
+   "wins": 22,
+   "winRate": 0.5238,
+   "winRateSmoothed": 0.5062,
+   "presence": 0.0207,
+   "pickRate": 0.0122,
+   "banRate": 0.0084,
+   "firstPickRate": 0.0476,
+   "avgPickOrder": 15.17,
+   "game1Share": 0.214,
+   "bySeason": {
+    "2025": 17,
+    "2026": 25
+   },
+   "winsBySeason": {
+    "2025": 10,
+    "2026": 12
+   },
+   "gamesBySeason": {
+    "2025": 17,
+    "2026": 25
+   }
+  },
+  "Anivia": {
+   "picks": 65,
+   "bans": 64,
+   "wins": 34,
+   "winRate": 0.5231,
+   "winRateSmoothed": 0.5081,
+   "presence": 0.0375,
+   "pickRate": 0.0189,
+   "banRate": 0.0186,
+   "firstPickRate": 0.0923,
+   "avgPickOrder": 13.83,
+   "game1Share": 0.323,
+   "bySeason": {
+    "2025": 9,
+    "2026": 56
+   },
+   "winsBySeason": {
+    "2025": 5,
+    "2026": 29
+   },
+   "gamesBySeason": {
+    "2025": 9,
+    "2026": 56
+   }
+  },
+  "Thresh": {
+   "picks": 21,
+   "bans": 12,
+   "wins": 8,
+   "winRate": 0.381,
+   "winRateSmoothed": 0.4823,
+   "presence": 0.0096,
+   "pickRate": 0.0061,
+   "banRate": 0.0035,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.19,
+   "game1Share": 0.19,
+   "bySeason": {
+    "2025": 13,
+    "2026": 8
+   },
+   "winsBySeason": {
+    "2025": 5,
+    "2026": 3
+   },
+   "gamesBySeason": {
+    "2025": 13,
+    "2026": 8
+   }
+  },
+  "Tryndamere": {
+   "picks": 3,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.6667,
+   "winRateSmoothed": 0.5041,
+   "presence": 0.0012,
+   "pickRate": 0.0009,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 3
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 3
+   }
+  },
+  "Zac": {
+   "picks": 3,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.6667,
+   "winRateSmoothed": 0.5041,
+   "presence": 0.0012,
+   "pickRate": 0.0009,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.67,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 3
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 3
+   }
+  },
+  "Janna": {
+   "picks": 4,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0015,
+   "pickRate": 0.0012,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.25,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 3,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 3,
+    "2026": 1
+   }
+  },
+  "Cho'Gath": {
+   "picks": 38,
+   "bans": 11,
+   "wins": 20,
+   "winRate": 0.5263,
+   "winRateSmoothed": 0.5063,
+   "presence": 0.0143,
+   "pickRate": 0.0111,
+   "banRate": 0.0032,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.47,
+   "game1Share": 0.237,
+   "bySeason": {
+    "2025": 36,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 19,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 36,
+    "2026": 2
+   }
+  },
+  "Aatrox": {
+   "picks": 158,
+   "bans": 48,
+   "wins": 78,
+   "winRate": 0.4937,
+   "winRateSmoothed": 0.4964,
+   "presence": 0.06,
+   "pickRate": 0.046,
+   "banRate": 0.014,
+   "firstPickRate": 0.0063,
+   "avgPickOrder": 16.02,
+   "game1Share": 0.253,
+   "bySeason": {
+    "2025": 117,
+    "2026": 41
+   },
+   "winsBySeason": {
+    "2025": 54,
+    "2026": 24
+   },
+   "gamesBySeason": {
+    "2025": 117,
+    "2026": 41
+   }
+  },
+  "Mordekaiser": {
+   "picks": 3,
+   "bans": 1,
+   "wins": 1,
+   "winRate": 0.3333,
+   "winRateSmoothed": 0.4959,
+   "presence": 0.0012,
+   "pickRate": 0.0009,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 19.67,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 2,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 2,
+    "2026": 1
+   }
+  },
+  "Amumu": {
+   "picks": 5,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.4,
+   "winRateSmoothed": 0.496,
+   "presence": 0.0017,
+   "pickRate": 0.0015,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.4,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 4,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 4,
+    "2026": 1
+   }
+  },
+  "Shen": {
+   "picks": 41,
+   "bans": 35,
+   "wins": 23,
+   "winRate": 0.561,
+   "winRateSmoothed": 0.5155,
+   "presence": 0.0221,
+   "pickRate": 0.0119,
+   "banRate": 0.0102,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.78,
+   "game1Share": 0.195,
+   "bySeason": {
+    "2025": 20,
+    "2026": 21
+   },
+   "winsBySeason": {
+    "2025": 7,
+    "2026": 16
+   },
+   "gamesBySeason": {
+    "2025": 20,
+    "2026": 21
+   }
+  },
+  "Karthus": {
+   "picks": 2,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 1.0,
+   "winRateSmoothed": 0.5082,
+   "presence": 0.0009,
+   "pickRate": 0.0006,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 10,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 2
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 2
+   }
+  },
+  "Diana": {
+   "picks": 6,
+   "bans": 1,
+   "wins": 0,
+   "winRate": 0.0,
+   "winRateSmoothed": 0.4762,
+   "presence": 0.002,
+   "pickRate": 0.0017,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.5,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 4,
+    "2026": 2
+   },
+   "winsBySeason": {},
+   "gamesBySeason": {
+    "2025": 4,
+    "2026": 2
+   }
+  },
+  "Aphelios": {
+   "picks": 65,
+   "bans": 28,
+   "wins": 29,
+   "winRate": 0.4462,
+   "winRateSmoothed": 0.4811,
+   "presence": 0.0271,
+   "pickRate": 0.0189,
+   "banRate": 0.0081,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 15.15,
+   "game1Share": 0.323,
+   "bySeason": {
+    "2025": 30,
+    "2026": 35
+   },
+   "winsBySeason": {
+    "2025": 14,
+    "2026": 15
+   },
+   "gamesBySeason": {
+    "2025": 30,
+    "2026": 35
+   }
+  },
+  "Mel": {
+   "picks": 24,
+   "bans": 40,
+   "wins": 5,
+   "winRate": 0.2083,
+   "winRateSmoothed": 0.4514,
+   "presence": 0.0186,
+   "pickRate": 0.007,
+   "banRate": 0.0116,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 13.92,
+   "game1Share": 0.292,
+   "bySeason": {
+    "2025": 13,
+    "2026": 11
+   },
+   "winsBySeason": {
+    "2025": 4,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 13,
+    "2026": 11
+   }
+  },
+  "Volibear": {
+   "picks": 17,
+   "bans": 11,
+   "wins": 10,
+   "winRate": 0.5882,
+   "winRateSmoothed": 0.5109,
+   "presence": 0.0081,
+   "pickRate": 0.0049,
+   "banRate": 0.0032,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.29,
+   "game1Share": 0.353,
+   "bySeason": {
+    "2025": 11,
+    "2026": 6
+   },
+   "winsBySeason": {
+    "2025": 8,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 11,
+    "2026": 6
+   }
+  },
+  "Irelia": {
+   "picks": 9,
+   "bans": 12,
+   "wins": 4,
+   "winRate": 0.4444,
+   "winRateSmoothed": 0.4961,
+   "presence": 0.0061,
+   "pickRate": 0.0026,
+   "banRate": 0.0035,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.22,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 3,
+    "2026": 6
+   },
+   "winsBySeason": {
+    "2025": 1,
+    "2026": 3
+   },
+   "gamesBySeason": {
+    "2025": 3,
+    "2026": 6
+   }
+  },
+  "Soraka": {
+   "picks": 5,
+   "bans": 0,
+   "wins": 4,
+   "winRate": 0.8,
+   "winRateSmoothed": 0.512,
+   "presence": 0.0015,
+   "pickRate": 0.0015,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 14.4,
+   "game1Share": 0.2,
+   "bySeason": {
+    "2025": 3,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 2,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 3,
+    "2026": 2
+   }
+  },
+  "Sivir": {
+   "picks": 158,
+   "bans": 125,
+   "wins": 87,
+   "winRate": 0.5506,
+   "winRateSmoothed": 0.5288,
+   "presence": 0.0824,
+   "pickRate": 0.046,
+   "banRate": 0.0364,
+   "firstPickRate": 0.0063,
+   "avgPickOrder": 14.98,
+   "game1Share": 0.297,
+   "bySeason": {
+    "2025": 120,
+    "2026": 38
+   },
+   "winsBySeason": {
+    "2025": 63,
+    "2026": 24
+   },
+   "gamesBySeason": {
+    "2025": 120,
+    "2026": 38
+   }
+  },
+  "Kennen": {
+   "picks": 23,
+   "bans": 7,
+   "wins": 12,
+   "winRate": 0.5217,
+   "winRateSmoothed": 0.5035,
+   "presence": 0.0087,
+   "pickRate": 0.0067,
+   "banRate": 0.002,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.26,
+   "game1Share": 0.174,
+   "bySeason": {
+    "2025": 10,
+    "2026": 13
+   },
+   "winsBySeason": {
+    "2025": 6,
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 10,
+    "2026": 13
+   }
+  },
+  "Taric": {
+   "picks": 7,
+   "bans": 0,
+   "wins": 3,
+   "winRate": 0.4286,
+   "winRateSmoothed": 0.4961,
+   "presence": 0.002,
+   "pickRate": 0.002,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18,
+   "game1Share": 0.143,
+   "bySeason": {
+    "2025": 6,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 3
+   },
+   "gamesBySeason": {
+    "2025": 6,
+    "2026": 1
+   }
+  },
+  "Warwick": {
+   "picks": 4,
+   "bans": 14,
+   "wins": 3,
+   "winRate": 0.75,
+   "winRateSmoothed": 0.5081,
+   "presence": 0.0052,
+   "pickRate": 0.0012,
+   "banRate": 0.0041,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.75,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2025": 4
+   },
+   "winsBySeason": {
+    "2025": 3
+   },
+   "gamesBySeason": {
+    "2025": 4
+   }
+  },
+  "Fiora": {
+   "picks": 6,
+   "bans": 1,
+   "wins": 4,
+   "winRate": 0.6667,
+   "winRateSmoothed": 0.5079,
+   "presence": 0.002,
+   "pickRate": 0.0017,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.67,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 6
+   },
+   "winsBySeason": {
+    "2025": 4
+   },
+   "gamesBySeason": {
+    "2025": 6
+   }
+  },
+  "Twitch": {
+   "picks": 2,
+   "bans": 3,
+   "wins": 1,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0015,
+   "pickRate": 0.0006,
+   "banRate": 0.0009,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.5,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 2
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 2
+   }
+  },
+  "Ryze": {
+   "picks": 314,
+   "bans": 182,
+   "wins": 157,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.1444,
+   "pickRate": 0.0914,
+   "banRate": 0.053,
+   "firstPickRate": 0.1911,
+   "avgPickOrder": 10.79,
+   "game1Share": 0.427,
+   "bySeason": {
+    "2025": 203,
+    "2026": 111
+   },
+   "winsBySeason": {
+    "2025": 103,
+    "2026": 54
+   },
+   "gamesBySeason": {
+    "2025": 203,
+    "2026": 111
+   }
+  },
+  "Kled": {
+   "picks": 15,
+   "bans": 2,
+   "wins": 9,
+   "winRate": 0.6,
+   "winRateSmoothed": 0.5111,
+   "presence": 0.0049,
+   "pickRate": 0.0044,
+   "banRate": 0.0006,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.93,
+   "game1Share": 0.6,
+   "bySeason": {
+    "2025": 6,
+    "2026": 9
+   },
+   "winsBySeason": {
+    "2025": 3,
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 6,
+    "2026": 9
+   }
+  },
+  "Vayne": {
+   "picks": 15,
+   "bans": 48,
+   "wins": 9,
+   "winRate": 0.6,
+   "winRateSmoothed": 0.5111,
+   "presence": 0.0183,
+   "pickRate": 0.0044,
+   "banRate": 0.014,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 19.2,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 3,
+    "2026": 12
+   },
+   "winsBySeason": {
+    "2025": 1,
+    "2026": 8
+   },
+   "gamesBySeason": {
+    "2025": 3,
+    "2026": 12
+   }
+  },
+  "Trundle": {
+   "picks": 155,
+   "bans": 169,
+   "wins": 71,
+   "winRate": 0.4581,
+   "winRateSmoothed": 0.4764,
+   "presence": 0.0943,
+   "pickRate": 0.0451,
+   "banRate": 0.0492,
+   "firstPickRate": 0.1097,
+   "avgPickOrder": 11.01,
+   "game1Share": 0.31,
+   "bySeason": {
+    "2025": 129,
+    "2026": 26
+   },
+   "winsBySeason": {
+    "2025": 56,
+    "2026": 15
+   },
+   "gamesBySeason": {
+    "2025": 129,
+    "2026": 26
+   }
+  },
+  "Aurelion Sol": {
+   "picks": 13,
+   "bans": 12,
+   "wins": 9,
+   "winRate": 0.6923,
+   "winRateSmoothed": 0.5188,
+   "presence": 0.0073,
+   "pickRate": 0.0038,
+   "banRate": 0.0035,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.92,
+   "game1Share": 0.308,
+   "bySeason": {
+    "2025": 9,
+    "2026": 4
+   },
+   "winsBySeason": {
+    "2025": 7,
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2025": 9,
+    "2026": 4
+   }
+  },
+  "Vex": {
+   "picks": 5,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 0.4,
+   "winRateSmoothed": 0.496,
+   "presence": 0.0015,
+   "pickRate": 0.0015,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.8,
+   "game1Share": 0.2,
+   "bySeason": {
+    "2025": 3,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 3,
+    "2026": 2
+   }
+  },
+  "Naafiri": {
+   "picks": 154,
+   "bans": 140,
+   "wins": 78,
+   "winRate": 0.5065,
+   "winRateSmoothed": 0.5036,
+   "presence": 0.0856,
+   "pickRate": 0.0448,
+   "banRate": 0.0407,
+   "firstPickRate": 0.1883,
+   "avgPickOrder": 11.06,
+   "game1Share": 0.448,
+   "bySeason": {
+    "2025": 124,
+    "2026": 30
+   },
+   "winsBySeason": {
+    "2025": 60,
+    "2026": 18
+   },
+   "gamesBySeason": {
+    "2025": 124,
+    "2026": 30
+   }
+  },
+  "Dr. Mundo": {
+   "picks": 49,
+   "bans": 55,
+   "wins": 25,
+   "winRate": 0.5102,
+   "winRateSmoothed": 0.503,
+   "presence": 0.0303,
+   "pickRate": 0.0143,
+   "banRate": 0.016,
+   "firstPickRate": 0.0612,
+   "avgPickOrder": 13.78,
+   "game1Share": 0.388,
+   "bySeason": {
+    "2025": 13,
+    "2026": 36
+   },
+   "winsBySeason": {
+    "2025": 6,
+    "2026": 19
+   },
+   "gamesBySeason": {
+    "2025": 13,
+    "2026": 36
+   }
+  },
+  "Annie": {
+   "picks": 163,
+   "bans": 162,
+   "wins": 82,
+   "winRate": 0.5031,
+   "winRateSmoothed": 0.5018,
+   "presence": 0.0946,
+   "pickRate": 0.0474,
+   "banRate": 0.0471,
+   "firstPickRate": 0.0798,
+   "avgPickOrder": 12.15,
+   "game1Share": 0.393,
+   "bySeason": {
+    "2025": 120,
+    "2026": 43
+   },
+   "winsBySeason": {
+    "2025": 61,
+    "2026": 21
+   },
+   "gamesBySeason": {
+    "2025": 120,
+    "2026": 43
+   }
+  },
+  "Vladimir": {
+   "picks": 8,
+   "bans": 2,
+   "wins": 3,
+   "winRate": 0.375,
+   "winRateSmoothed": 0.4922,
+   "presence": 0.0029,
+   "pickRate": 0.0023,
+   "banRate": 0.0006,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2025": 8
+   },
+   "winsBySeason": {
+    "2025": 3
+   },
+   "gamesBySeason": {
+    "2025": 8
+   }
+  },
+  "Yorick": {
+   "picks": 98,
+   "bans": 84,
+   "wins": 39,
+   "winRate": 0.398,
+   "winRateSmoothed": 0.4541,
+   "presence": 0.053,
+   "pickRate": 0.0285,
+   "banRate": 0.0244,
+   "firstPickRate": 0.0204,
+   "avgPickOrder": 14.96,
+   "game1Share": 0.143,
+   "bySeason": {
+    "2025": 90,
+    "2026": 8
+   },
+   "winsBySeason": {
+    "2025": 36,
+    "2026": 3
+   },
+   "gamesBySeason": {
+    "2025": 90,
+    "2026": 8
+   }
+  },
+  "Fiddlesticks": {
+   "picks": 4,
+   "bans": 2,
+   "wins": 3,
+   "winRate": 0.75,
+   "winRateSmoothed": 0.5081,
+   "presence": 0.0017,
+   "pickRate": 0.0012,
+   "banRate": 0.0006,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 20,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2025": 4
+   },
+   "winsBySeason": {
+    "2025": 3
+   },
+   "gamesBySeason": {
+    "2025": 4
+   }
+  },
+  "Zed": {
+   "picks": 17,
+   "bans": 11,
+   "wins": 11,
+   "winRate": 0.6471,
+   "winRateSmoothed": 0.5182,
+   "presence": 0.0081,
+   "pickRate": 0.0049,
+   "banRate": 0.0032,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 13.88,
+   "game1Share": 0.059,
+   "bySeason": {
+    "2025": 15,
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2025": 10,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 15,
+    "2026": 2
+   }
+  },
+  "Malphite": {
+   "picks": 15,
+   "bans": 37,
+   "wins": 6,
+   "winRate": 0.4,
+   "winRateSmoothed": 0.4889,
+   "presence": 0.0151,
+   "pickRate": 0.0044,
+   "banRate": 0.0108,
+   "firstPickRate": 0.0667,
+   "avgPickOrder": 16.67,
+   "game1Share": 0.467,
+   "bySeason": {
+    "2025": 2,
+    "2026": 13
+   },
+   "winsBySeason": {
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 2,
+    "2026": 13
+   }
+  },
+  "Milio": {
+   "picks": 56,
+   "bans": 13,
+   "wins": 23,
+   "winRate": 0.4107,
+   "winRateSmoothed": 0.4716,
+   "presence": 0.0201,
+   "pickRate": 0.0163,
+   "banRate": 0.0038,
+   "firstPickRate": 0.0179,
+   "avgPickOrder": 11.71,
+   "game1Share": 0.375,
+   "bySeason": {
+    "2025": 15,
+    "2026": 41
+   },
+   "winsBySeason": {
+    "2025": 4,
+    "2026": 19
+   },
+   "gamesBySeason": {
+    "2025": 15,
+    "2026": 41
+   }
+  },
+  "Talon": {
+   "picks": 1,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 1.0,
+   "winRateSmoothed": 0.5041,
+   "presence": 0.0003,
+   "pickRate": 0.0003,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 19,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 1
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 1
+   }
+  },
+  "Veigar": {
+   "picks": 3,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 0.6667,
+   "winRateSmoothed": 0.5041,
+   "presence": 0.0009,
+   "pickRate": 0.0009,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.33,
+   "game1Share": 0.333,
+   "bySeason": {
+    "2025": 2,
+    "2026": 1
+   },
+   "winsBySeason": {
+    "2025": 1,
+    "2026": 1
+   },
+   "gamesBySeason": {
+    "2025": 2,
+    "2026": 1
+   }
+  },
+  "Kha'Zix": {
+   "picks": 7,
+   "bans": 1,
+   "wins": 5,
+   "winRate": 0.7143,
+   "winRateSmoothed": 0.5118,
+   "presence": 0.0023,
+   "pickRate": 0.002,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.71,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 2,
+    "2026": 5
+   },
+   "winsBySeason": {
+    "2025": 1,
+    "2026": 4
+   },
+   "gamesBySeason": {
+    "2025": 2,
+    "2026": 5
+   }
+  },
+  "Morgana": {
+   "picks": 6,
+   "bans": 4,
+   "wins": 3,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0029,
+   "pickRate": 0.0017,
+   "banRate": 0.0012,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.67,
+   "game1Share": 0.167,
+   "bySeason": {
+    "2025": 6
+   },
+   "winsBySeason": {
+    "2025": 3
+   },
+   "gamesBySeason": {
+    "2025": 6
+   }
+  },
+  "Kassadin": {
+   "picks": 2,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 1.0,
+   "winRateSmoothed": 0.5082,
+   "presence": 0.0006,
+   "pickRate": 0.0006,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 19.5,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 2
+   },
+   "winsBySeason": {
+    "2025": 2
+   },
+   "gamesBySeason": {
+    "2025": 2
+   }
+  },
+  "Malzahar": {
+   "picks": 2,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "winRateSmoothed": 0.4918,
+   "presence": 0.0006,
+   "pickRate": 0.0006,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 14.5,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2025": 2
+   },
+   "winsBySeason": {},
+   "gamesBySeason": {
+    "2025": 2
+   }
+  },
+  "Yunara": {
+   "picks": 177,
+   "bans": 235,
+   "wins": 91,
+   "winRate": 0.5141,
+   "winRateSmoothed": 0.5084,
+   "presence": 0.1199,
+   "pickRate": 0.0515,
+   "banRate": 0.0684,
+   "firstPickRate": 0.2994,
+   "avgPickOrder": 9.84,
+   "game1Share": 0.514,
+   "bySeason": {
+    "2025": 67,
+    "2026": 110
+   },
+   "winsBySeason": {
+    "2025": 37,
+    "2026": 54
+   },
+   "gamesBySeason": {
+    "2025": 67,
+    "2026": 110
+   }
+  },
+  "Darius": {
+   "picks": 0,
+   "bans": 2,
+   "wins": 0,
+   "winRate": null,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0006,
+   "pickRate": 0.0,
+   "banRate": 0.0006,
+   "firstPickRate": 0.0,
+   "avgPickOrder": null,
+   "game1Share": 0.0,
+   "bySeason": {},
+   "winsBySeason": {},
+   "gamesBySeason": {}
+  },
+  "Hecarim": {
+   "picks": 1,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 1.0,
+   "winRateSmoothed": 0.5041,
+   "presence": 0.0003,
+   "pickRate": 0.0003,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 20,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 1
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 1
+   }
+  },
+  "Qiyana": {
+   "picks": 20,
+   "bans": 26,
+   "wins": 10,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0134,
+   "pickRate": 0.0058,
+   "banRate": 0.0076,
+   "firstPickRate": 0.15,
+   "avgPickOrder": 14.2,
+   "game1Share": 0.4,
+   "bySeason": {
+    "2025": 7,
+    "2026": 13
+   },
+   "winsBySeason": {
+    "2025": 1,
+    "2026": 9
+   },
+   "gamesBySeason": {
+    "2025": 7,
+    "2026": 13
+   }
+  },
+  "Rek'Sai": {
+   "picks": 20,
+   "bans": 2,
+   "wins": 11,
+   "winRate": 0.55,
+   "winRateSmoothed": 0.5071,
+   "presence": 0.0064,
+   "pickRate": 0.0058,
+   "banRate": 0.0006,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17.4,
+   "game1Share": 0.3,
+   "bySeason": {
+    "2025": 10,
+    "2026": 10
+   },
+   "winsBySeason": {
+    "2025": 5,
+    "2026": 6
+   },
+   "gamesBySeason": {
+    "2025": 10,
+    "2026": 10
+   }
+  },
+  "Singed": {
+   "picks": 1,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 1.0,
+   "winRateSmoothed": 0.5041,
+   "presence": 0.0003,
+   "pickRate": 0.0003,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 17,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 1
+   },
+   "winsBySeason": {
+    "2025": 1
+   },
+   "gamesBySeason": {
+    "2025": 1
+   }
+  },
+  "Lissandra": {
+   "picks": 8,
+   "bans": 5,
+   "wins": 5,
+   "winRate": 0.625,
+   "winRateSmoothed": 0.5078,
+   "presence": 0.0038,
+   "pickRate": 0.0023,
+   "banRate": 0.0015,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.38,
+   "game1Share": 0.125,
+   "bySeason": {
+    "2025": 1,
+    "2026": 7
+   },
+   "winsBySeason": {
+    "2025": 1,
+    "2026": 4
+   },
+   "gamesBySeason": {
+    "2025": 1,
+    "2026": 7
+   }
+  },
+  "Rammus": {
+   "picks": 1,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "winRateSmoothed": 0.4959,
+   "presence": 0.0003,
+   "pickRate": 0.0003,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 20,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2025": 1
+   },
+   "winsBySeason": {},
+   "gamesBySeason": {
+    "2025": 1
+   }
+  },
+  "Zaahen": {
+   "picks": 33,
+   "bans": 12,
+   "wins": 17,
+   "winRate": 0.5152,
+   "winRateSmoothed": 0.5033,
+   "presence": 0.0131,
+   "pickRate": 0.0096,
+   "banRate": 0.0035,
+   "firstPickRate": 0.0303,
+   "avgPickOrder": 16.39,
+   "game1Share": 0.303,
+   "bySeason": {
+    "2026": 33
+   },
+   "winsBySeason": {
+    "2026": 17
+   },
+   "gamesBySeason": {
+    "2026": 33
+   }
+  },
+  "Ekko": {
+   "picks": 2,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "winRateSmoothed": 0.4918,
+   "presence": 0.0006,
+   "pickRate": 0.0006,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 15.5,
+   "game1Share": 1.0,
+   "bySeason": {
+    "2026": 2
+   },
+   "winsBySeason": {},
+   "gamesBySeason": {
+    "2026": 2
+   }
+  },
+  "Nasus": {
+   "picks": 3,
+   "bans": 7,
+   "wins": 3,
+   "winRate": 1.0,
+   "winRateSmoothed": 0.5122,
+   "presence": 0.0029,
+   "pickRate": 0.0009,
+   "banRate": 0.002,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.33,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2026": 3
+   },
+   "winsBySeason": {
+    "2026": 3
+   },
+   "gamesBySeason": {
+    "2026": 3
+   }
+  },
+  "Sona": {
+   "picks": 2,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "winRateSmoothed": 0.4918,
+   "presence": 0.0006,
+   "pickRate": 0.0006,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 18.5,
+   "game1Share": 0.0,
+   "bySeason": {
+    "2026": 2
+   },
+   "winsBySeason": {},
+   "gamesBySeason": {
+    "2026": 2
+   }
+  },
+  "Graves": {
+   "picks": 0,
+   "bans": 1,
+   "wins": 0,
+   "winRate": null,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0003,
+   "pickRate": 0.0,
+   "banRate": 0.0003,
+   "firstPickRate": 0.0,
+   "avgPickOrder": null,
+   "game1Share": 0.0,
+   "bySeason": {},
+   "winsBySeason": {},
+   "gamesBySeason": {}
+  },
+  "Quinn": {
+   "picks": 2,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 1.0,
+   "winRateSmoothed": 0.5082,
+   "presence": 0.0006,
+   "pickRate": 0.0006,
+   "banRate": 0.0,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 20,
+   "game1Share": 0.5,
+   "bySeason": {
+    "2026": 2
+   },
+   "winsBySeason": {
+    "2026": 2
+   },
+   "gamesBySeason": {
+    "2026": 2
+   }
+  },
+  "Shyvana": {
+   "picks": 8,
+   "bans": 4,
+   "wins": 4,
+   "winRate": 0.5,
+   "winRateSmoothed": 0.5,
+   "presence": 0.0035,
+   "pickRate": 0.0023,
+   "banRate": 0.0012,
+   "firstPickRate": 0.0,
+   "avgPickOrder": 16.25,
+   "game1Share": 0.25,
+   "bySeason": {
+    "2026": 8
+   },
+   "winsBySeason": {
+    "2026": 4
+   },
+   "gamesBySeason": {
+    "2026": 8
+   }
+  },
+  "Locke": {
+   "picks": 7,
+   "bans": 19,
+   "wins": 5,
+   "winRate": 0.7143,
+   "winRateSmoothed": 0.5118,
+   "presence": 0.0076,
+   "pickRate": 0.002,
+   "banRate": 0.0055,
+   "firstPickRate": 0.1429,
+   "avgPickOrder": 15.29,
+   "game1Share": 0.571,
+   "bySeason": {
+    "2026": 7
+   },
+   "winsBySeason": {
+    "2026": 5
+   },
+   "gamesBySeason": {
+    "2026": 7
+   }
+  }
+ },
+ "pickOrder": [
+  {
+   "pickOrder": 7,
+   "games": 1718,
+   "wins": 887,
+   "winRate": 0.5163
+  },
+  {
+   "pickOrder": 8,
+   "games": 1718,
+   "wins": 831,
+   "winRate": 0.4837
+  },
+  {
+   "pickOrder": 9,
+   "games": 1718,
+   "wins": 831,
+   "winRate": 0.4837
+  },
+  {
+   "pickOrder": 10,
+   "games": 1718,
+   "wins": 887,
+   "winRate": 0.5163
+  },
+  {
+   "pickOrder": 11,
+   "games": 1718,
+   "wins": 887,
+   "winRate": 0.5163
+  },
+  {
+   "pickOrder": 12,
+   "games": 1717,
+   "wins": 831,
+   "winRate": 0.484
+  },
+  {
+   "pickOrder": 17,
+   "games": 1718,
+   "wins": 831,
+   "winRate": 0.4837
+  },
+  {
+   "pickOrder": 18,
+   "games": 1718,
+   "wins": 887,
+   "winRate": 0.5163
+  },
+  {
+   "pickOrder": 19,
+   "games": 1718,
+   "wins": 887,
+   "winRate": 0.5163
+  },
+  {
+   "pickOrder": 20,
+   "games": 1718,
+   "wins": 831,
+   "winRate": 0.4837
+  }
+ ],
+ "fearlessByEvent": {
+  "LCK - Split 2 2025": {
+   "series": 94,
+   "fearless": 94,
+   "nonFearless": 0
+  },
+  "LCK - Split 3 2025": {
+   "series": 75,
+   "fearless": 75,
+   "nonFearless": 0
+  },
+  "LEC - Spring 2025": {
+   "series": 53,
+   "fearless": 53,
+   "nonFearless": 0
+  },
+  "LEC - Spring 2026": {
+   "series": 53,
+   "fearless": 53,
+   "nonFearless": 0
+  },
+  "LCK - LCK Cup 2025": {
+   "series": 38,
+   "fearless": 38,
+   "nonFearless": 0
+  },
+  "LCS - Split 2 2026": {
+   "series": 35,
+   "fearless": 35,
+   "nonFearless": 0
+  },
+  "LEC - Summer 2025": {
+   "series": 28,
+   "fearless": 28,
+   "nonFearless": 0
+  },
+  "LTA North - Split 2 2025": {
+   "series": 24,
+   "fearless": 24,
+   "nonFearless": 0
+  },
+  "LTA South - Split 2 2025": {
+   "series": 23,
+   "fearless": 23,
+   "nonFearless": 0
+  },
+  "LTA South - Split 3 2025": {
+   "series": 22,
+   "fearless": 22,
+   "nonFearless": 0
+  },
+  "LTA North - Split 3 2025": {
+   "series": 22,
+   "fearless": 22,
+   "nonFearless": 0
+  },
+  "LCS - Split 1 2026": {
+   "series": 20,
+   "fearless": 20,
+   "nonFearless": 0
+  },
+  "LEC - Winter 2025": {
+   "series": 14,
+   "fearless": 14,
+   "nonFearless": 0
+  },
+  "LEC - LEC Versus 2026": {
+   "series": 12,
+   "fearless": 12,
+   "nonFearless": 0
+  },
+  "LCS - Split 3 2026": {
+   "series": 11,
+   "fearless": 11,
+   "nonFearless": 0
+  },
+  "LTA South - Split 1 2025": {
+   "series": 10,
+   "fearless": 10,
+   "nonFearless": 0
+  },
+  "LTA North - Split 1 2025": {
+   "series": 10,
+   "fearless": 10,
+   "nonFearless": 0
+  },
+  "LTA Cross-Conference - Split 1 2025": {
+   "series": 7,
+   "fearless": 7,
+   "nonFearless": 0
+  },
+  "LCS - Promotion 2026": {
+   "series": 7,
+   "fearless": 7,
+   "nonFearless": 0
+  },
+  "LTA Cross-Conference - Regional Championship 2025": {
+   "series": 6,
+   "fearless": 6,
+   "nonFearless": 0
+  }
+ }
+}

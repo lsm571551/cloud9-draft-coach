@@ -1,21 +1,239 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>DraftCoach — LoL 밴픽 코치</title>
-<style>body{font-family:sans-serif;background:#0a1428;color:#cdbf9f;margin:0;padding:24px}h1{color:#c8aa6e}.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}select{width:100%;padding:8px;margin:4px 0;background:#091428;color:#f0e6d2;border:1px solid #785a28}button{background:#c8aa6e;border:0;padding:12px 24px;font-size:16px;cursor:pointer}#out{margin-top:20px;background:#091428;padding:16px;border:1px solid #785a28;white-space:pre-line}</style></head>
-<body><h1>DraftCoach — 리그 오브 레전드 밴픽 코치</h1>
-<p>우리 팀과 상대 팀 챔피언을 고르면 조합 점수, 카운터, 운영 팁을 알려줍니다.</p>
-<div class="grid"><div><h3>우리 팀</h3><div id="ally"></div></div><div><h3>상대 팀</h3><div id="enemy"></div></div>
-<div><h3>분석</h3><button onclick="analyze()">조합 분석하기</button><div id="out">챔피언을 선택하세요.</div></div></div>
-<script>
-const champs={아리:{dmg:'AP',cc:2,mob:3,late:2},야스오:{dmg:'AD',cc:1,mob:3,late:3},말파이트:{dmg:'AP',cc:3,mob:1,late:2},징크스:{dmg:'AD',cc:1,mob:1,late:3},쓰레쉬:{dmg:'AD',cc:3,mob:1,late:1},리신:{dmg:'AD',cc:2,mob:3,late:1},오리아나:{dmg:'AP',cc:3,mob:1,late:3},케인:{dmg:'AD',cc:1,mob:3,late:2},룰루:{dmg:'AP',cc:2,mob:1,late:2},다리우스:{dmg:'AD',cc:1,mob:1,late:1}};
-const names=Object.keys(champs);
-for(const id of['ally','enemy']){const el=document.getElementById(id);for(let i=0;i<5;i++){const s=document.createElement('select');s.innerHTML='<option value="">선택</option>'+names.map(n=>`<option>${n}</option>`).join('');el.appendChild(s);}}
-function team(id){return[...document.querySelectorAll('#'+id+' select')].map(s=>s.value).filter(Boolean)}
-function score(t){if(!t.length)return null;const ap=t.filter(n=>champs[n].dmg=='AP').length,ad=t.length-ap;
-const cc=t.reduce((a,n)=>a+champs[n].cc,0),mob=t.reduce((a,n)=>a+champs[n].mob,0),late=t.reduce((a,n)=>a+champs[n].late,0);
-const bal=100-Math.abs(ap-ad)*18;return{ap,ad,cc,mob,late,total:Math.round(bal*0.4+cc*4+mob*3+late*4)}}
-function analyze(){const a=score(team('ally')),e=score(team('enemy'));if(!a||!e){out.textContent='양 팀 모두 챔피언을 선택하세요.';return}
-let tips=[];if(a.ap==0||a.ad==0)tips.push('⚠ 데미지 타입이 한쪽으로 치우쳤어요. 상대 방어 아이템에 막힐 수 있어요.');
-if(a.cc<e.cc)tips.push('상대 CC가 더 강해요. 정화/수은 장식띠를 고려하세요.');
-if(a.late>e.late)tips.push('후반이 유리해요. 초반 교전을 피하고 성장하세요.');else tips.push('초중반에 승부를 봐야 해요. 오브젝트를 빠르게 챙기세요.');
-if(a.mob>e.mob)tips.push('기동성이 좋아요. 사이드 운영과 픽오프가 유리해요.');
-out.textContent=`우리 팀 점수 ${a.total} (AP ${a.ap}/AD ${a.ad}, CC ${a.cc}, 기동 ${a.mob}, 후반 ${a.late})\n상대 팀 점수 ${e.total} (AP ${e.ap}/AD ${e.ad}, CC ${e.cc}, 기동 ${e.mob}, 후반 ${e.late})\n\n`+tips.join('\n')}
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>DraftCoach — Fearless Draft organizer for LoL coaches</title>
+<meta name="description" content="DraftCoach is a Fearless Draft organizer and scouting workbench for League of Legends coaches: series-aware draft rules, opponent pick/ban tendencies from 1,736 pro games, and a live draft win-rate model." />
+<link rel="preconnect" href="https://ddragon.leagueoflegends.com" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a1428'/%3E%3Cpath d='M22 70 50 26l28 44z' fill='%23c8aa6e'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#0a1428"/><path d="M22 70 50 26l28 44z" fill="#c8aa6e"/></svg>
+    <div>
+      <h1>DraftCoach</h1>
+      <p class="tagline">Fearless Draft organizer &amp; scouting workbench</p>
+    </div>
+  </div>
+
+  <form class="series-setup" id="series-form" autocomplete="off">
+    <div class="field">
+      <label for="blue-name">Blue</label>
+      <input id="blue-name" name="blueName" type="text" maxlength="24" value="Cloud9 Kia" />
+    </div>
+    <div class="field">
+      <label for="red-name">Red</label>
+      <input id="red-name" name="redName" type="text" maxlength="24" value="Team Liquid Alienware" />
+    </div>
+    <div class="field">
+      <label for="format">Format</label>
+      <select id="format" name="format">
+        <option value="Bo1">Best of 1</option>
+        <option value="Bo3" selected>Best of 3</option>
+        <option value="Bo5">Best of 5</option>
+      </select>
+    </div>
+    <label class="switch" title="Fearless Draft: champions played in an earlier game are unavailable for the rest of the series">
+      <input type="checkbox" id="fearless" checked />
+      <span>Fearless</span>
+    </label>
+    <button type="submit" class="btn primary" id="apply-setup">New series</button>
+  </form>
+
+  <div class="topbar-actions">
+    <button class="btn" id="demo-btn" title="Play a scripted Fearless Bo3 demo">▶ Demo</button>
+    <button class="btn" id="share-btn" title="Copy a share code for this series">Share</button>
+    <button class="btn" id="load-btn" title="Load a series from a share code or JSON file">Load</button>
+    <button class="btn" id="export-btn" title="Download this series as JSON">Export</button>
+  </div>
+</header>
+
+<section class="scorebar" aria-label="Series score">
+  <div class="score-side blue">
+    <span class="side-chip">BLUE</span>
+    <strong id="score-blue-name">Cloud9 Kia</strong>
+    <span class="score" id="score-blue">0</span>
+  </div>
+  <div class="score-middle">
+    <div class="game-tabs" id="game-tabs" role="tablist" aria-label="Games"></div>
+    <button class="btn small" id="next-game" hidden>Start next game →</button>
+    <button class="btn small ghost" id="set-winner" hidden>Record winner…</button>
+  </div>
+  <div class="score-side red">
+    <span class="score" id="score-red">0</span>
+    <strong id="score-red-name">Team Liquid Alienware</strong>
+    <span class="side-chip">RED</span>
+  </div>
+</section>
+
+<div class="caption" id="demo-caption" hidden></div>
+
+<main class="board">
+  <!-- BLUE SIDE -->
+  <section class="team-panel blue" id="panel-blue" aria-label="Blue team">
+    <header class="panel-head">
+      <h2><span class="side-dot"></span><span id="blue-head-name">Cloud9 Kia</span></h2>
+      <span class="pool" id="blue-pool"></span>
+    </header>
+    <div class="ban-row" data-side="blue" data-kind="ban" id="bans-blue"></div>
+    <div class="pick-row" data-side="blue" data-kind="pick" id="picks-blue"></div>
+  </section>
+
+  <!-- CENTER -->
+  <section class="center-panel">
+    <div class="turn-card">
+      <div class="turn-main">
+        <span class="turn-side" id="turn-side">BLUE</span>
+        <span class="turn-action" id="turn-action">ban 1 of 5</span>
+      </div>
+      <div class="turn-meta">
+        <span class="clock" id="clock" aria-label="Pick timer">0:30</span>
+        <span class="progress" id="draft-progress">0 / 20 actions</span>
+      </div>
+    </div>
+
+    <div class="winrate-card">
+      <div class="winrate-head">
+        <span>Live draft win rate <em id="winrate-confidence">very low confidence</em></span>
+        <span class="model-note" id="model-note"></span>
+      </div>
+      <div class="winrate-bar" role="img" aria-labelledby="wr-blue wr-red">
+        <div class="wr-blue" id="wr-blue-fill" style="width:50%"></div>
+        <div class="wr-marker" style="left:50%"></div>
+      </div>
+      <div class="winrate-legend">
+        <span id="wr-blue">50.0% blue</span>
+        <span id="wr-red">50.0% red</span>
+      </div>
+      <ul class="reasons" id="winrate-reasons"></ul>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Panels">
+      <button role="tab" aria-selected="true" data-tab="pool" id="tab-pool">Champions</button>
+      <button role="tab" aria-selected="false" data-tab="coach" id="tab-coach">Coach</button>
+      <button role="tab" aria-selected="false" data-tab="scout" id="tab-scout">Scouting</button>
+      <button role="tab" aria-selected="false" data-tab="model" id="tab-model">Model</button>
+    </nav>
+
+    <div class="tab-body" id="tab-pool">
+      <div class="pool-tools">
+        <input type="search" id="champ-search" placeholder="Search champion, tag or role…" aria-label="Search champions" />
+        <div class="chips" id="role-chips">
+          <button class="chip active" data-role="">All</button>
+          <button class="chip" data-role="top">Top</button>
+          <button class="chip" data-role="jungle">Jungle</button>
+          <button class="chip" data-role="mid">Mid</button>
+          <button class="chip" data-role="bot">Bot</button>
+          <button class="chip" data-role="support">Support</button>
+        </div>
+        <span class="pool-count" id="pool-count"></span>
+      </div>
+      <div class="champ-grid" id="champ-grid" role="listbox" aria-label="Champion pool"></div>
+    </div>
+
+    <div class="tab-body" id="tab-coach" hidden>
+      <div class="coach-grid" id="coach-analysis"></div>
+      <div class="card">
+        <h3>Recommended for this <span id="coach-slot-kind">pick</span></h3>
+        <p class="muted" id="coach-rec-hint"></p>
+        <ol class="rec-list" id="coach-recs"></ol>
+      </div>
+    </div>
+
+    <div class="tab-body" id="tab-scout" hidden>
+      <div class="scout-head">
+        <label for="scout-team">Opponent</label>
+        <select id="scout-team"></select>
+        <span class="muted" id="scout-meta"></span>
+      </div>
+      <div id="scout-body" class="scout-body"></div>
+    </div>
+
+    <div class="tab-body" id="tab-model" hidden>
+      <div class="card">
+        <h3>Where the win rate comes from</h3>
+        <p class="muted">
+          A logistic model over composition features, fitted on real professional drafts and validated on a season it never saw.
+          It measures the <strong>draft only</strong> — roster strength is deliberately excluded, so the bar reflects what the picks are worth, not who is playing.
+        </p>
+        <div id="model-metrics" class="metrics"></div>
+        <table class="weights" id="model-weights"></table>
+      </div>
+      <div class="card">
+        <h3>Calibration on the held-out season</h3>
+        <table class="weights" id="model-calibration"></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- RED SIDE -->
+  <section class="team-panel red" id="panel-red" aria-label="Red team">
+    <header class="panel-head">
+      <h2><span class="side-dot"></span><span id="red-head-name">Team Liquid Alienware</span></h2>
+      <span class="pool" id="red-pool"></span>
+    </header>
+    <div class="ban-row" data-side="red" data-kind="ban" id="bans-red"></div>
+    <div class="pick-row" data-side="red" data-kind="pick" id="picks-red"></div>
+  </section>
+</main>
+
+<section class="footer-grid">
+  <div class="card">
+    <h3>Fearless pool <span class="muted" id="fearless-count"></span></h3>
+    <p class="muted">Champions played earlier in this series cannot be picked again.</p>
+    <div class="fearless-pool" id="fearless-pool"></div>
+  </div>
+  <div class="card notes-card">
+    <h3>Coach notes <span class="muted">(saved with the series)</span></h3>
+    <textarea id="notes" rows="4" placeholder="Game 1 plan: ban Varus, force red into a front-to-back fight…"></textarea>
+    <div class="notes-actions">
+      <button class="btn" id="undo-btn" title="Undo (Ctrl+Z)">↶ Undo</button>
+      <button class="btn" id="redo-btn" title="Redo (Ctrl+Shift+Z)">↷ Redo</button>
+      <button class="btn danger" id="reset-btn" title="Clear this game's picks">Clear game</button>
+      <span class="muted" id="save-state"></span>
+    </div>
+  </div>
+</section>
+
+<dialog id="share-dialog">
+  <form method="dialog">
+    <h2>Share this series</h2>
+    <p class="muted">Paste this code into another DraftCoach to continue the same draft.</p>
+    <textarea id="share-code" rows="5" readonly></textarea>
+    <div class="dialog-actions">
+      <button class="btn primary" value="copy" id="copy-share">Copy code</button>
+      <button class="btn" value="close">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="load-dialog">
+  <form method="dialog">
+    <h2>Load a series</h2>
+    <p class="muted">Paste a DraftCoach share code, or choose a JSON file exported from this app.</p>
+    <textarea id="load-code" rows="5" placeholder="eyJ2IjoxLCJibHVlTmFtZSI6…"></textarea>
+    <input type="file" id="load-file" accept="application/json,.json" />
+    <div class="dialog-actions">
+      <button class="btn primary" value="load" id="do-load">Load</button>
+      <button class="btn" value="close">Cancel</button>
+    </div>
+    <p class="error" id="load-error" hidden></p>
+  </form>
+</dialog>
+
+<footer class="site-foot">
+  <p>
+    DraftCoach · Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 · Category 2 (LoL) — Modular Draft Organizer (Fearless ready).
+    Scouting aggregates derived from the official GRID League of Legends data (LCK · LEC · LCS · LTA 2025–2026);
+    raw GRID events are not redistributed. Champion art by Riot Games (Data Dragon), used under Riot's fan-project policy.
+  </p>
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

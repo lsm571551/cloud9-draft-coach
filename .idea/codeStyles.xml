@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectCodeStyleConfiguration">
+    <code_scheme name="Project" version="173">
+      <option name="LINE_SEPARATOR" value="&#10;" />
+      <codeStyleSettings language="JavaScript">
+        <option name="RIGHT_MARGIN" value="120" />
+        <option name="ALIGN_MULTILINE_PARAMETERS" value="false" />
+        <indentOptions>
+          <option name="INDENT_SIZE" value="2" />
+          <option name="CONTINUATION_INDENT_SIZE" value="4" />
+          <option name="TAB_SIZE" value="2" />
+        </indentOptions>
+      </codeStyleSettings>
+      <codeStyleSettings language="Python">
+        <indentOptions>
+          <option name="INDENT_SIZE" value="4" />
+          <option name="TAB_SIZE" value="4" />
+        </indentOptions>
+      </codeStyleSettings>
+    </code_scheme>
+  </component>
+</project>

@@ -495,6 +495,7 @@ function renderCoach() {
 
   const compCard = div('card');
   compCard.append(div('h3', 'Composition: blue / red'));
+  compCard.append(div('muted', 'The bar shows whichever side leads; the numbers are blue / red.'));
   compCard.append(barRow('Damage AD', blue.ad + blue.hybrid * 0.5, red.ad + red.hybrid * 0.5, 5, (v) => v.toFixed(1)));
   compCard.append(barRow('Damage AP', blue.ap + blue.hybrid * 0.5, red.ap + red.hybrid * 0.5, 5, (v) => v.toFixed(1)));
   compCard.append(barRow('CC', blue.cc, red.cc, 3));
@@ -550,12 +551,17 @@ function renderCoach() {
         picks, side, registry, prior, model: MODEL, scouting, opponentTeam: app.scoutTeam, available, limit: 6,
       });
 
+  if (!slot) {
+    const item = document.createElement('li');
+    item.className = 'muted';
+    item.textContent = 'Draft complete — start the next game or clear a slot to get recommendations again.';
+    recs.appendChild(item);
+    return;
+  }
   if (!rows.length) {
     const item = document.createElement('li');
     item.className = 'muted';
-    item.textContent = slot
-      ? 'No recommendation available (scouting data missing for this opponent).'
-      : 'Nothing to recommend right now.';
+    item.textContent = 'No recommendation available (scouting data missing for this opponent).';
     recs.appendChild(item);
     return;
   }
